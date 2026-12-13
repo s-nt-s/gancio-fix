@@ -31,6 +31,8 @@ class Event(NamedTuple):
     online_locations: str
     tags: tuple[str, ...]
     place: Place
+    description: Optional[str] = None
+    multidate: Optional[bool] = None
 
     @classmethod
     def build(cls, obj: dict):
@@ -58,8 +60,8 @@ class Gancio:
         user: str,
         password: str,
         start: Optional[datetime | int] = None,
-        show_recurrent: Optional[bool] = None,
-        max_items: Optional[int] = None
+        max_items: Optional[int] = None,
+        show_recurrent: Optional[bool] = False,
     ):
         token = self.__login(host, user, password)
         self.__r = R(
@@ -74,6 +76,7 @@ class Gancio:
 
     def __login(self, host: str, user: str, password: str):
         r = R.requests(
+            dict,
             "POST",
             f"{host}/oauth/login",
             data=dict(
@@ -83,18 +86,24 @@ class Gancio:
                 client_id="self"
             )
         )
-        if not isinstance(r, dict):
-            raise ValueError()
         access_token = r.get("access_token")
         if not isinstance(access_token, str):
             raise ValueError()
         return access_token
 
     def user(self):
-        data = self.__r.get("/user")
-        if not isinstance(data, dict):
-            raise ValueError()
-        return data
+        return self.__r.get(dict, "/user")
+
+    def event(self, id: int):
+        try:
+            r = self.__r.get(
+                dict,
+                f'/event/detail/{id}',
+            )
+            return Event.build(r)
+        except HTTPError as e:
+            if e.code != 404:
+                raise
 
     def events(self):
         data = {k: v for k, v in dict(
@@ -102,9 +111,11 @@ class Gancio:
             max=self.__max_items,
             start=self.__start
         ).items() if v is not None}
-        events = self.__r.get("/events", data=data)
-        if not isinstance(events, list):
-            raise ValueError()
+        events = self.__r.get(
+            list,
+            "/events",
+            data=data
+        )
         data: list[Event] = []
         for e in events:
             if not isinstance(e, dict):
@@ -117,7 +128,10 @@ class Gancio:
         for e in self.events():
             for t in e.tags:
                 tags[t] = tags.get(t, 0) + 1
-        tags = dict(sorted(tags.items(), key=lambda kv: (kv[1], kv[0])))
+        tags = dict(sorted(
+            tags.items(),
+            key=lambda kv: (kv[1], kv[0])
+        ))
         return tags
 
     def places(self):
@@ -125,14 +139,50 @@ class Gancio:
         for e in self.events():
             if e.place:
                 places[e.place] = places.get(e.place, 0) + 1
-        places = dict(sorted(places.items(), key=lambda kv: (kv[1], kv[0])))
+        places = dict(sorted(
+            places.items(),
+            key=lambda kv: (kv[1], kv[0])
+        ))
         return places
 
-    def edit(self, id: int, **data):
+    def edit(
+        self,
+        id: int,
+        **data
+    ):
+        if "id" in data:
+            raise ValueError(data)
         if not data:
-            return
-        data = {**{"id": id}, **data}
-        return self.__r.put("/event", data=data)
+            return None
+        old_val = self.event(id)
+        if old_val is None:
+            return None
+        new_val = {**{"id": id}, **data}
+        for k, v in {
+            "tags": old_val.tags,
+            "start_datetime": old_val.start_datetime,
+            "end_datetime": old_val.end_datetime,
+            "online_locations": old_val.online_locations,
+            "description": old_val.description,
+            "multidate": old_val.multidate,
+            "place_id": old_val.place.id if old_val.place else None,
+            "image": "keep"
+        }.items():
+            if v is not None and k not in new_val:
+                new_val[k] = v
+        return self.__r.put(dict, "/event", data=new_val)
+
+    def fix(
+        self,
+        id: int,
+        place_id: Optional[int] = None,
+        tags: Optional[tuple[str, ...]] = None
+    ):
+        return self.edit(
+            id,
+            place_id=place_id,
+            tags=tags,
+        )
 
 
 if __name__ == "__main__":
@@ -142,9 +192,9 @@ if __name__ == "__main__":
         environ['GANCIO_USER'],
         environ['GANCIO_PASS'],
         start=2000,
-        show_recurrent=True
+        show_recurrent=False
     )
-    r = g.edit(1, title="borrame editadoooo", place_id=1)
+    r = g.edit(1, title="borrame edit")
     #print(json.dumps(r, indent=2))
     print(r)
-    
+

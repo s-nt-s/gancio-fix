@@ -2,7 +2,10 @@ import json
 from urllib.parse import urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
-from typing import Optional
+from typing import Optional, TypeVar
+
+
+T = TypeVar("T")
 
 
 def decode(content: bytes, encoding: str):
@@ -20,24 +23,42 @@ class R:
         self.__root = root
         self.__headers = headers
 
-    def put(self, path: str, data: Optional[dict] = None):
+    def put(
+        self,
+        tp: type[T],
+        path: str,
+        data: Optional[dict] = None,
+    ) -> T:
         return R.requests(
+            tp,
             "PUT",
             f"{self.__root}{path}",
             data=data,
             headers=self.__headers
         )
 
-    def post(self, path: str, data: Optional[dict] = None):
+    def post(
+        self,
+        tp: type[T],
+        path: str,
+        data: Optional[dict] = None,
+    ) -> T:
         return R.requests(
+            tp,
             "POST",
             f"{self.__root}{path}",
             data=data,
             headers=self.__headers
         )
 
-    def get(self, path: str, data: Optional[dict] = None):
+    def get(
+        self,
+        tp: type[T],
+        path: str,
+        data: Optional[dict] = None,
+    ) -> T:
         return R.requests(
+            tp,
             "GET",
             f"{self.__root}{path}",
             data=data,
@@ -45,7 +66,14 @@ class R:
         )
 
     @classmethod
-    def requests(cls, method: str, url: str, data: Optional[dict] = None, headers: Optional[dict] = None):
+    def requests(
+        cls,
+        tp: type[T],
+        method: str,
+        url: str,
+        data: Optional[dict] = None,
+        headers: Optional[dict] = None
+    ) -> T:
         method = method.upper()
         headers = headers or {}
         headers.update({
@@ -75,8 +103,13 @@ class R:
         )
         content = cls.__get_content(request)
         if not content:
-            return None
-        return json.loads(content)
+            raise ValueError(f"{request.full_url} = empty")
+        obj = json.loads(content)
+        if obj is None:
+            raise ValueError(f"{request.full_url} = None")
+        if not isinstance(obj, tp):
+            raise ValueError(f"{request.full_url} = {type(obj)}")
+        return obj
 
     @classmethod
     def __get_content(cls, request: Request):
@@ -84,7 +117,7 @@ class R:
             with urlopen(request) as r:
                 return decode(
                     r.read(),
-                    r.headers.get_content_charset() 
+                    r.headers.get_content_charset()
                 )
         except HTTPError as e:
             text = decode(
