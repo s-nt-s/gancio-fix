@@ -2,6 +2,10 @@ from core.R import R
 from datetime import datetime
 from typing import Callable, NamedTuple, TypeVar, cast, Optional
 from urllib.error import HTTPError
+from urllib.parse import quote
+import logging
+
+logger = logging.getLogger(__name__)
 
 
 T = TypeVar("T", bound=tuple)
@@ -31,8 +35,10 @@ class Event(NamedTuple):
     online_locations: str
     tags: tuple[str, ...]
     place: Place
+    isRecurrent: Optional[bool] = None
     description: Optional[str] = None
     multidate: Optional[bool] = None
+    parentId: Optional[int] = None
 
     @classmethod
     def build(cls, obj: dict):
@@ -43,6 +49,11 @@ class Event(NamedTuple):
             if v:
                 obj[k] = build(tp, v)
         obj['tags'] = tuple(obj.get('tags', []))
+        rec = obj.get("recurrent", False)
+        if isinstance(rec, dict) and rec:
+            obj['isRecurrent'] = True
+        elif rec is None:
+            obj['isRecurrent'] = True
         return build(cls, obj)
 
 
@@ -104,6 +115,7 @@ class Gancio:
         except HTTPError as e:
             if e.code != 404:
                 raise
+            logger.warning(f"Event[id={id}] not found")
 
     def events(self):
         data = {k: v for k, v in dict(
@@ -120,19 +132,31 @@ class Gancio:
         for e in events:
             if not isinstance(e, dict):
                 raise ValueError()
-            data.append(Event.build(e))
+            ev = Event.build(e)
+            if self.__show_recurrent is False and ev.isRecurrent is None:
+                ev = ev._replace(isRecurrent=False)
+            data.append(ev)
         return tuple(data)
 
     def tags(self):
         tags: dict[str, int] = {}
-        for e in self.events():
-            for t in e.tags:
-                tags[t] = tags.get(t, 0) + 1
+        for t in self.__r.get(list, '/tags'):
+            tags[t['tag']] = t['count']
         tags = dict(sorted(
             tags.items(),
             key=lambda kv: (kv[1], kv[0])
         ))
         return tags
+
+    def delete_tag(self, tag: str):
+        try:
+            r = self.__r.delete(str, f"/tag/{quote(tag, safe='')}")
+            if r != "OK":
+                raise ValueError(r)
+        except HTTPError as e:
+            if e.code != 404:
+                raise
+            logger.warning(f"tag[{tag}] not found")
 
     def places(self):
         places: dict[Place, int] = {}
@@ -157,6 +181,8 @@ class Gancio:
         old_val = self.event(id)
         if old_val is None:
             return None
+        if old_val.parentId is not None or old_val.isRecurrent is True:
+            raise NotImplementedError("Recurrent event")
         new_val = {**{"id": id}, **data}
         for k, v in {
             "tags": old_val.tags,
@@ -194,7 +220,7 @@ if __name__ == "__main__":
         start=2000,
         show_recurrent=False
     )
-    r = g.edit(1, title="borrame edit")
+    r = g.delete_tag("una")
     #print(json.dumps(r, indent=2))
     print(r)
 

@@ -3,6 +3,7 @@ from urllib.parse import urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from typing import Optional, TypeVar
+from json.decoder import JSONDecodeError
 
 
 T = TypeVar("T")
@@ -65,6 +66,20 @@ class R:
             headers=self.__headers
         )
 
+    def delete(
+        self,
+        tp: type[T],
+        path: str,
+        data: Optional[dict] = None,
+    ) -> T:
+        return R.requests(
+            tp,
+            "DELETE",
+            f"{self.__root}{path}",
+            data=data,
+            headers=self.__headers
+        )
+
     @classmethod
     def requests(
         cls,
@@ -104,6 +119,8 @@ class R:
         content = cls.__get_content(request)
         if not content:
             raise ValueError(f"{request.full_url} = empty")
+        if tp == str:
+            return content
         obj = json.loads(content)
         if obj is None:
             raise ValueError(f"{request.full_url} = None")
