@@ -1,7 +1,7 @@
 2026-12-15
 
 | # | Tag |
-|--:|:---.|
+|--:|:----|
 | 19801 | [Taller](https://mad.convoca.la/tag/Taller) |
 | 4062 | [La Horizontal](https://mad.convoca.la/tag/La Horizontal) |
 | 1162 | [Transfeminista](https://mad.convoca.la/tag/Transfeminista) |
