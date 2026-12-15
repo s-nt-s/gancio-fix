@@ -1,60 +1,12 @@
 from core.R import R
 from datetime import datetime
-from typing import Callable, NamedTuple, TypeVar, cast, Optional
+from typing import Optional
 from urllib.error import HTTPError
 from urllib.parse import quote
+from core.model import Event, Place
 import logging
 
 logger = logging.getLogger(__name__)
-
-
-T = TypeVar("T", bound=tuple)
-
-
-def build(x: type[T], obj: dict[str, object]) -> T:
-    fields: tuple[str, ...] = getattr(x, "_fields")
-    data = {field: obj.get(field) for field in fields}
-    constructor = cast(Callable[..., T], x)
-    return constructor(**data)
-
-
-class Place(NamedTuple):
-    id: int
-    name: str
-    address: str
-    latitude: float
-    longitude: float
-
-
-class Event(NamedTuple):
-    id: int
-    title: str
-    slug: str
-    start_datetime: int
-    end_datetime: int
-    online_locations: str
-    tags: tuple[str, ...]
-    place: Place
-    isRecurrent: Optional[bool] = None
-    description: Optional[str] = None
-    multidate: Optional[bool] = None
-    parentId: Optional[int] = None
-
-    @classmethod
-    def build(cls, obj: dict):
-        for k, tp in {
-            'place': Place
-        }.items():
-            v = obj.get(k)
-            if v:
-                obj[k] = build(tp, v)
-        obj['tags'] = tuple(obj.get('tags', []))
-        rec = obj.get("recurrent", False)
-        if isinstance(rec, dict) and rec:
-            obj['isRecurrent'] = True
-        elif rec is None:
-            obj['isRecurrent'] = True
-        return build(cls, obj)
 
 
 def to_timestamp(d: datetime | int | None):
@@ -140,11 +92,18 @@ class Gancio:
 
     def tags(self):
         tags: dict[str, int] = {}
-        for t in self.__r.get(list, '/tags'):
-            tags[t['tag']] = t['count']
+        try:
+            for t in self.__r.get(list, '/tags'):
+                tags[t['tag']] = t['count']
+        except HTTPError as e:
+            if e.code != 403:
+                raise
+            for e in self.events():
+                for t in e.tags:
+                    tags[t] = tags.get(t, 0) + 1
         tags = dict(sorted(
             tags.items(),
-            key=lambda kv: (kv[1], kv[0])
+            key=lambda kv: (-kv[1], kv[0])
         ))
         return tags
 
@@ -165,7 +124,7 @@ class Gancio:
                 places[e.place] = places.get(e.place, 0) + 1
         places = dict(sorted(
             places.items(),
-            key=lambda kv: (kv[1], kv[0])
+            key=lambda kv: (-kv[1], kv[0])
         ))
         return places
 
@@ -220,7 +179,7 @@ if __name__ == "__main__":
         start=2000,
         show_recurrent=False
     )
-    r = g.delete_tag("una")
-    #print(json.dumps(r, indent=2))
-    print(r)
+    r = g.tags()
+    for k, v in r.items():
+        print(v, k)
 
