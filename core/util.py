@@ -22,6 +22,17 @@ def mkRe(*args: str):
     return re.compile(r, flags=re.I)
 
 
+def reSearch(r: re.Pattern | str, *args: str | None):
+    if r is None:
+        return False
+    if isinstance(r, str):
+        r = mkRe(r)
+    for a in args:
+        if a is not None and r.search(a):
+            return True
+    return False
+
+
 def simplify(s: str):
     if s is None:
         return ''

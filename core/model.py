@@ -1,5 +1,6 @@
 from typing import NamedTuple, Optional
 from core.util import simplify, build
+import re
 
 
 class Place(NamedTuple):
@@ -42,7 +43,9 @@ class Event(NamedTuple):
 
     def get_plain_tags(self):
         tags: list[str] = []
-        for t in map(simplify, self.tags):
-            if t and t not in tags:
-                tags.append(t)
+        for t in self.tags:
+            for x in re.split(r"\s+#\s*", t):
+                x = simplify(x.lstrip("#"))
+                if x and x not in tags:
+                    tags.append(x)
         return tuple(tags)
