@@ -14,13 +14,13 @@ today = date.today()
 with open("docs/TAGS.md", "w") as f:
     f.write(f"{today:%Y-%m-%d}\n\n")
     f.write("| # | Tag |\n")
-    f.write("|--:|:---.|\n")
+    f.write("|--:|:----|\n")
     for t, c in G.tags().items():
         f.write(f"| {c} | [{t}](https://mad.convoca.la/tag/{t}) |\n")
 
 today = date.today()
 with open("docs/PLACES.md", "w") as f:
     f.write("| # | Place |\n")
-    f.write("|--:|:---.|\n")
+    f.write("|--:|:----|\n")
     for p, c in G.places().items():
-        f.write(f"| {c} | [{p}](https://mad.convoca.la/place/{p.id}) |\n")
+        f.write(f"| {c} | [{p.name}](https://mad.convoca.la/place/{p.id}) |\n")
