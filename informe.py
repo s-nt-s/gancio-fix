@@ -1,6 +1,7 @@
 from os import environ
 from core.gancio import Gancio
 from datetime import date
+from urllib.parse import quote
 
 G = Gancio(
     environ['GANCIO_HOST'],
@@ -16,7 +17,8 @@ with open("docs/TAGS.md", "w") as f:
     f.write("| # | Tag |\n")
     f.write("|--:|:----|\n")
     for t, c in G.tags().items():
-        f.write(f"| {c} | [{t}](https://mad.convoca.la/tag/{t}) |\n")
+        encoded_tag = quote(t, safe="")
+        f.write(f"| {c} | [{t}](https://mad.convoca.la/tag/{encoded_tag}) |\n")
 
 today = date.today()
 with open("docs/PLACES.md", "w") as f:
