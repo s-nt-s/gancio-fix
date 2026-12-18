@@ -108,42 +108,15 @@ class Attribute:
         return False
 
 
-class NoMixto(
-    Attribute,
-    name="No mixto",
-    kink=AttKind.PUBLIC,
-    regex=mkRe(
-        "flinta",
-        r"No[\-\s]*mixto",
-        r"Sesi[oó]n exclusiva para mujeres",
-    ),
-):
-    def isForMe(
-        self,
-        e: Event
-    ) -> bool:
-        if super().isForMe(e):
-            return True
-        if reSearch(
-            "Bookelarre",
-            e.title,
-            *e.tags
-        ) and reSearch(
-            "ateneo\b.*\bmaliciosa",
-            e.place.name if e.place else None
-        ):
-            return True
-        return False
-
-
 Attribute.register(
     Attribute(
         name="Cine",
         kink=AttKind.FORMAT,
         regex=mkRe(
-            r"cine",
-            r"cine[\s-]*for[úu]m",
+            r"cine[\s-]*f[óo]rum",
             r"pel[ií]cula",
+            r"cine[\s-]*club",
+            r"Video[\s-]*f[óo]rum"
             r"cinebollum",
             r"documental",
             r"Pelis y Pili",
@@ -151,6 +124,10 @@ Attribute.register(
             r"Duraci[oó]n del documental",
             r"proyecci[oó]n de la pel[ií]cula",
             r"cine de animaci[oó]n",
+        ),
+        regex_title_or_tag=mkRe(
+            r"cine",
+            r"proyecci[oó]n",
         )
     ),
     Attribute(
@@ -159,40 +136,55 @@ Attribute.register(
         regex=mkRe(
             r"taller(es)?",
             r"clases? de",
-            r"intercambio de idiomas",
             r"hack-?lab",
-            r"laboratorio ciudadano",
-            r"la uni en",
             r"teknokasa",
             r'a-k-m-e',
             r'kawin',
-            r'Repair\s*Caf[eé]',
+            r"intercambio de idiomas",
+            r"laboratorio ciudadano",
+            r"la uni en",
+            r'Repair\s*Caf[eé](\s*Madrid)?',
             r"Curso presencial",
+            r"no compres\b.*\bcose",
         ),
         regex_title=mkRe(
             r"formaci[oó]n de",
-            r"curso de",
-            r"no compres\b.*\bcose",
             r"iniciaci[óo]n al",
+            r"curso de",
         ),
+        regex_tag=mkRe(
+            r"coser",
+            r"costura",
+            r"bordar",
+            r"intensivo",
+            r"descoser"
+        )
     ),
     Attribute(
         name="Danza",
         kink=AttKind.FORMAT,
         regex=mkRe(
+            r"Swing\s*Del?\s*Barrio",
+            r"Baile\s*Social",
+            r"Danza\s*Contempor[aá]nea",
+        ),
+        regex_title_or_tag=mkRe(
             r"danzas?",
             r"bailes?",
+            r"Swing",
         )
     ),
     Attribute(
         name="Teatro",
         kink=AttKind.FORMAT,
         regex=mkRe(
+            r"mi[ck]ro\s*abierto",
+            r"comedia perform[aá]tica",
+        ),
+        regex_title_or_tag=mkRe(
             r"teatro",
             r"teatral",
-            r"mi[ck]ro abierto",
             r"performances?",
-            r"comedia perform[aá]tica",
             r"dramaturgia"
         )
     ),
@@ -203,14 +195,21 @@ Attribute.register(
             r"ANARKO-M[ÚU]SICA",
             r"Jazz (4|for) a cause",
             r"ZAMBOMBA FLAMENCA",
-            r"m[uú]sica electr[óo]nica"
+            r"m[uú]sica electr[óo]nica",
+            r"JAMLLECAS"
         ),
-        regex_title=mkRe(
+        regex_title_or_tag=mkRe(
             r"cancionero",
             r"conciertos?",
             r"coros?",
             r"swing",
-            r"m[úu]sica"
+            r"m[úu]sica",
+            r"m[úu]sicaSocial",
+            r"m[úu]sicaendirecto",
+            r"rap",
+            r"hip[\-\s]*hop",
+            r"jam",
+            r"cato",
         )
     ),
     Attribute(
@@ -218,7 +217,7 @@ Attribute.register(
         kink=AttKind.FORMAT,
         regex=mkRe(
             r"Psicolog[ií]a en el Ateneo",
-            r"Charla-debate",
+            r"Charla[\-\s]*debate",
             r"Discusi[oó]n cr[ií]tica sobre",
             r"Presentaci[oó]n Informe",
             r"Charla Informativa",
@@ -226,24 +225,21 @@ Attribute.register(
             r"conoce tus derechos",
             r"Jornadas? por",
             r"Damos la charlita",
-            "Charla cr[ií]tica",
-            "charla sobre",
-            "vendr[aá]n a conversar sobre",
-            "conferencia",
-            "conversaremos con",
+            r"Charla cr[ií]tica",
+            r"charla sobre",
+            r"vendr[aá]n a conversar sobre",
+            r"conversaremos con",
             r"A lo largo de la charla",
             r"en este coloquio",
             r"Habr[aá] charla",
+            r"mesa redonda",
         ),
         regex_title_or_tag=mkRe(
-            r"charla",
-            r"presentaci[óo]n",
-            r"libros?",
-            r"Fanzines?",
             r"charlas?",
             r"conversatorios?",
             r"coloquios?",
             r"Conferencias?",
+            r"presentaci[óo]n(es)?",
         ),
     ),
     Attribute(
@@ -257,7 +253,7 @@ Attribute.register(
     Attribute(
         name="Exposición",
         kink=AttKind.FORMAT,
-        regex=mkRe(
+        regex_title_or_tag=mkRe(
             r"exposici[óo]n",
             r"mini[\s\-]*expo",
         )
@@ -266,30 +262,26 @@ Attribute.register(
         name="Manifestación",
         kink=AttKind.FORMAT,
         regex=mkRe(
-            r"Manifestaci[oó]n(es)?",
             r"marcha Republicana",
-            r'concentraci[oó]n',
             r"bicicritica",
+        ),
+        regex_title_or_tag=mkRe(
+            r"Manifestaci[oó]n(es)?",
+            r'concentraci[oó]n',
         )
     ),
     Attribute(
         name="Club de lectura",
         kink=AttKind.FORMAT,
         regex=mkRe(
-            r"club de lectura",
+            r"(club|grupo)\s*de\s*lectura",
             r"tertulia Literaria",
             r"grupo de lectura",
-            r"clubdelectura",
-            r"grupodelectura",
             r"bookelarre",
             r"Filosof[ií]a PEC",
             r"Lectura y discusi[oó]n p[uú]blica",
             r"grupo abierto de lectura",
             r"leer un texto y razonar",
-            r"El libro analiza",
-            r"Presentaci[óo]n del? libro",
-            r"Hablaremos con\b.*?\bsobre su libro",
-            r"presenta(r[eé])?mos el (nuevo )?libro",
         )
     ),
     Attribute(
@@ -299,11 +291,6 @@ Attribute.register(
             r"kafeta",
             r"GAME NIGHT",
             r"Juegos de mesa",
-            r"fiest[oó]n",
-            r"pinchada",
-            r"Sarao",
-            r"fiesta",
-            r"cañeo",
             r"Paella Republicana",
             r"Comida bailable",
             r"gymkhana",
@@ -313,9 +300,14 @@ Attribute.register(
             r"DJ Set(s|lists?)?",
             r"pintxadas?",
             r"elektronikas?",
+            r"fiest[oó]n",
+            r"pinchada",
+            r"Sarao",
+            r"cañeo",
         ),
         regex_title_or_tag=mkRe(
             r"Verm[uú]",
+            r"fiestas?",
         )
     ),
     Attribute(
@@ -327,6 +319,21 @@ Attribute.register(
             r"baloncesto",
             r"deporte",
             r"gimnasia",
+            r"Artes Marciales",
+            r"Gimnasia",
+            r"Preparaci[oó]n F[íi]sica",
+            r"Tai[\-\s]*Chi[\-\s]*Zen",
+        ),
+        regex_tag=mkRe(
+            r"entrenamiento"
+        )
+    ),
+    Attribute(
+        name="Bienvenida",
+        kink=AttKind.FORMAT,
+        regex_title_or_tag=mkRe(
+            r"ven a desayunar",
+            r"bienvenida",
         )
     ),
 
@@ -337,6 +344,19 @@ Attribute.register(
             r"infantil(es)?",
             r"para niñ[aex@]s",
             r"ven con tus peques",
+        ),
+        regex_tag=mkRe(
+            r"niñ[aoex@]s"
+        )
+    ),
+    Attribute(
+        name="No mixto",
+        kink=AttKind.PUBLIC,
+        regex=mkRe(
+            r"flinta",
+            r"No[\-\s]*mixto",
+            r"Sesi[oó]n exclusiva para mujeres",
+            r"Bookelarre",
         )
     ),
 
@@ -347,6 +367,110 @@ Attribute.register(
             r"ecologismos?",
             r"ecolog[íi]as?"
         )
-    )
+    ),
+    Attribute(
+        name="Feminismo",
+        kink=AttKind.TOPIC,
+        regex=mkRe(
+            r"(trans)?feminismos?"
+        )
+    ),
+    Attribute(
+        name="Palestina",
+        kink=AttKind.TOPIC,
+        regex=mkRe(
+            r"Palestina",
+            r"Gaza",
+            r"🇵🇸"
+        )
+    ),
+    Attribute(
+        name="Vivienda",
+        kink=AttKind.TOPIC,
+        regex=mkRe(
+            r"PAH",
+            r"Sindicato\s*de\s*Inquilin[ao]s",
+            r"Afectad[oa]s por la hipoteca",
+            r"Vivienda\s*Es\s*Derecho"
+        ),
+        regex_tag=mkRe(
+            r"vivienda",
+        )
+    ),
+    Attribute(
+        name="Educación",
+        kink=AttKind.TOPIC,
+        regex=mkRe(
+            r"Educaci[oó]n\s*P[úu]blica"
+        ),
+        regex_tag=mkRe(
+            r"Educaci[oó]n",
+        )
+    ),
+    Attribute(
+        name="Sanidad",
+        kink=AttKind.TOPIC,
+        regex=mkRe(
+            r"Sanidad\s*P[úu]blica"
+        ),
+        regex_tag=mkRe(
+            r"sanidad",
+        )
+    ),
+    Attribute(
+        name="Hacklab",
+        kink=AttKind.TOPIC,
+        regex=mkRe(
+            r"Hack[\-]*lab"
+        )
+    ),
+    Attribute(
+        name="Poesía",
+        kink=AttKind.TOPIC,
+        regex_title_or_tag=mkRe(
+            r"poes[íi]a"
+        )
+    ),
+    Attribute(
+        name="Literatura",
+        kink=AttKind.TOPIC,
+        regex=mkRe(
+            r"El libro analiza",
+            r"Presentaci[oó]n\s*Libro",
+            r"Presentaci[óo]n del? libro",
+            r"Hablaremos con\b.*?\bsobre su libro",
+            r"presenta(r[eé])?mos el (nuevo )?libro",
+        ),
+        regex_title_or_tag=mkRe(
+            r"libros?"
+        )
+    ),
+    Attribute(
+        name="Literatura",
+        kink=AttKind.TOPIC,
+        regex=mkRe(
+            r"Software Libre",
+            r"linux",
+            r"GNU",
+            r"open[-\s]*source",
+            r"c[óo]digo abierto"
+        ),
+    ),
+    Attribute(
+        name="Comida vegana",
+        kink=AttKind.TOPIC,
+        regex=mkRe(
+            r"(comida|cena)\s*vegana",
+            r"(comida|cena) 100% vegana",
+        ),
+    ),
+    Attribute(
+        name="Antiespecismo",
+        kink=AttKind.TOPIC,
+        regex=mkRe(
+            r"veganismo",
+            r"antie[\-\s]*specismo",
+            r"liberaci[oó]n\s*animal",
+        ),
+    ),
 )
-
