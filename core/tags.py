@@ -304,7 +304,7 @@ TAGS = MappingProxyType({**{
         r"Memoria Feminista Interseccional LGTB[QIA\+]*",
         r"Docentes LGTB[QIA\+]*",
         r"Colectivo Bisexual Taberna Bi",
-        r"derechos LGBT[QIA\+]*"
+        r"derechos LG(BT|TB)[QIA\+]*"
     ),
     "Radio": mkReTag(
         r"Radio Libre",
