@@ -170,7 +170,7 @@ TAGS = MappingProxyType({**{
         r"Plataforma De Vallekas Por La Educaci[oó]n P[uú]blica",
         r"menos lectivas",
     ),
-    "Costural": mkReTag(
+    "Costura": mkReTag(
         "Antifashion",
         "coser",
         "costura"

@@ -28,7 +28,7 @@
 | 87 | Charla |
 | 87 | Deporte |
 | 82 | LGTBIQA+ |
-| 77 | Costural |
+| 77 | Costura |
 | 77 | Vivienda |
 | 74 | Feminismo |
 | 70 | Hacklab |
