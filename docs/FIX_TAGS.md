@@ -6,7 +6,7 @@
 | 4074 | La horizontal |
 | 1311 | Teatro |
 | 1163 | Transfeminista |
-| 1054 | Danza |
+| 1078 | Danza |
 | 1050 | Investigación del movimiento |
 | 1016 | Máscaras |
 | 707 | Clases |
@@ -18,6 +18,7 @@
 | 144 | CSO La Rosa |
 | 132 | Palestina |
 | 127 | La Villana |
+| 123 | Deporte |
 | 114 | Ecologismo |
 | 112 | Cinefórum |
 | 105 | Festival |
@@ -26,7 +27,6 @@
 | 97 | Concentración |
 | 93 | Asesoría abierta |
 | 87 | Charla |
-| 87 | Deporte |
 | 82 | LGTBIQA+ |
 | 77 | Costura |
 | 77 | Vivienda |
@@ -60,17 +60,13 @@
 | 37 | Presentación libro |
 | 37 | Reciclado textil |
 | 36 | Ateneo |
-| 36 | Entrenamiento |
 | 36 | JAM |
-| 35 | Preparación Física |
 | 33 | Carabanchel |
 | 33 | Encuentro |
-| 33 | Intensivo |
 | 33 | JAMLLECAS |
 | 33 | Presentación |
 | 32 | Canto |
 | 32 | Comida |
-| 32 | Evento Semanal |
 | 32 | Participación Comunitaria |
 | 31 | Bienvenida |
 | 30 | Documental |
@@ -85,15 +81,13 @@
 | 27 | Gimnasia |
 | 27 | Mad Convócala |
 | 26 | Clown |
-| 26 | EspaciodeIgualdadElenaArnedoSoriano |
+| 26 | Espacio de Igualdad |
 | 26 | Relajacion |
 | 26 | Respiracion |
 | 26 | Sindicato de inquilinas |
 | 26 | Tai-chi Zen |
-| 26 | Tetuán |
 | 24 | Acción comunitaria |
 | 24 | No a la tala |
-| 23 | Danza Contemporánea |
 | 23 | Marxismo |
 | 23 | No recortes en Madrid en igualdad |
 | 23 | Transformación social |
@@ -270,6 +264,7 @@
 | 6 | Madconvocala |
 | 6 | Medioambiente |
 | 6 | NoMixto |
+| 6 | Orgullo loco |
 | 6 | Otoño libertario |
 | 6 | Redes Sociales |
 | 6 | Tecnoecologismo |
@@ -309,7 +304,6 @@
 | 5 | Migraciones |
 | 5 | Migración |
 | 5 | Musicaendirecto |
-| 5 | Orgullo loco |
 | 5 | Perú |
 | 5 | Serigrafia |
 | 5 | Tecnología |
@@ -583,7 +577,7 @@
 | 2 | Okupa |
 | 2 | OllaComún |
 | 2 | Openstreetmap |
-| 2 | Orgullocritico |
+| 2 | Orgullo critico |
 | 2 | Palenque |
 | 2 | Pamela Palenciano |
 | 2 | Pancartas |
@@ -845,7 +839,6 @@
 | 1 | CírculoDeBellasArtes |
 | 1 | DISIDENCIA |
 | 1 | Dalia Rosetti |
-| 1 | Danzas Tradicionales |
 | 1 | Debater |
 | 1 | Debian |
 | 1 | Decoración |
@@ -1172,7 +1165,6 @@
 | 1 | Openday |
 | 1 | Oprimidos |
 | 1 | Orgullo |
-| 1 | Orgullolocoprendemadrid |
 | 1 | Otoño |
 | 1 | Otoñolibertario |
 | 1 | OvershootDay |
@@ -1350,7 +1342,6 @@
 | 1 | Terrorismo |
 | 1 | Testimonios |
 | 1 | Tetafest |
-| 1 | Tetuan |
 | 1 | TheEast |
 | 1 | Titeres |
 | 1 | Toledo |

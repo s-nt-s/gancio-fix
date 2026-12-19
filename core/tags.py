@@ -47,12 +47,12 @@ def normalize_tag(*tags: str):
             match = find_tags(x)
             if match:
                 for o in match:
-                    if o not in ok:
+                    if o not in ok and not RM_TAG.match(o):
                         ok.append(o)
                 continue
             if (" " in x and x == x.upper()) or x == x.lower():
                 x = x.capitalize()
-            if x not in ok:
+            if x not in ok and not RM_TAG.match(x):
                 ok.append(x)
     return tuple(ok)
 
@@ -68,7 +68,10 @@ RM_TAG = mkReTag(
     r"Arganzuela",
     r"ciudad lineal"
     r"Acci[oó]n",
-    r"Valle[ck]as"
+    r"Valle[ck]as",
+    r"Intensivo",
+    r"Evento Semanal",
+    r"Tetu[aá]n",
 )
 
 TAGS = MappingProxyType({**{
@@ -205,6 +208,10 @@ TAGS = MappingProxyType({**{
         "Yoga",
         "YogaPatio Yoga Auto-Cuidado"
     ),
+    "Deporte": mkReTag(
+        r"Preparaci[oó]n F[ií]sica",
+        r"Entrenamiento"
+    ),
     "Antigordofobia": mkReTag(
         r"(anti )?Gordofobia",
         r"Bloke Grode",
@@ -332,7 +339,7 @@ TAGS = MappingProxyType({**{
         r"Derechos humanos",
         r"ddhh",
     ),
-    "EspaciodeIgualdadElenaArnedoSoriano": mkReTag(
+    "Espacio de Igualdad": mkReTag(
         r"Espacio de igualdad",
         r"Espacio de Igualdad Elena Arnedo Soriano",
     ),
@@ -370,10 +377,11 @@ TAGS = MappingProxyType({**{
         r"Stop Re Arm Europe"
     ),
     "Orgullo loco": mkReTag(
-        "Orgullo loco( Madrid)?",
+        r"Orgullo loco( Madrid)?",
+        r"Orgullo loco prende madrid",
     ),
     "Vivienda": mkReTag(
-        "Vivienda es derecho",
+        r"Vivienda es derecho",
         r"Organizaci[oó]n de Vivienda Tetuán",
         "Sindicato Vivienda Carabanchel"
         r"Sindicato de Vivienda de Tetu[aá]n",
@@ -394,7 +402,14 @@ TAGS = MappingProxyType({**{
     "Baile": mkReTag(
         r"Baile( Social)?"
     ),
+    "Danza": mkReTag(
+        r"Danza",
+        r"Danza Contempor[aá]nea",
+        r"Danzas Tradicionales"
+    )
 }, **mkDataReTag(
+    "Orgullo vallekano",
+    "Orgullo critico",
     "La uni en la calle",
     "Canarias tiene un limite"
     "Orgullo critico",
@@ -440,7 +455,6 @@ TAGS = MappingProxyType({**{
     "Arte emergente",
     "Comida de traje",
     "Comida popular",
-    "Orgullo vallekano",
     "Soberanía tecnológica",
     "Memoria histórica",
     "Apoyo mutuo",
