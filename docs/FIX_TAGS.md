@@ -94,6 +94,7 @@
 | 22 | Ariskas |
 | 22 | Creatividad |
 | 22 | Fiestas |
+| 22 | No monogamia |
 | 22 | Psicología |
 | 21 | Coloquio |
 | 21 | Descoser |
@@ -124,7 +125,6 @@
 | 16 | Aniversario 15M |
 | 16 | CSOA La Ferroviaria |
 | 16 | Huelga |
-| 16 | No monogamia |
 | 16 | Red de Apoyo Laboral |
 | 16 | Reparación |
 | 15 | 8M |
@@ -155,7 +155,6 @@
 | 12 | Exposición |
 | 12 | Fanzine |
 | 12 | Paseo |
-| 12 | PoliamorMadrid |
 | 12 | Talleres |
 | 12 | Teknokasa |
 | 12 | Yo defiendo este árbol |
@@ -263,7 +262,6 @@
 | 6 | NoMixto |
 | 6 | Orgullo loco |
 | 6 | Otoño libertario |
-| 6 | Poliamor |
 | 6 | Redes Sociales |
 | 6 | Tecnoecologismo |
 | 5 | 12 de octubre Nada que celebrar |
@@ -272,7 +270,6 @@
 | 5 | Aka fest |
 | 5 | Akantaros |
 | 5 | Amigos de la tierra |
-| 5 | AnarquiaRelacional |
 | 5 | Antifranquismo |
 | 5 | Antipunitivismo |
 | 5 | Arte Contemporáneo |
@@ -458,7 +455,6 @@
 | 2 | AltoElFuegoYA |
 | 2 | Amnistía |
 | 2 | Anarquía |
-| 2 | Anarquía relacional |
 | 2 | Antiespecista |
 | 2 | Antifa |
 | 2 | Argentina |
@@ -663,7 +659,6 @@
 | 1 | Amistad |
 | 1 | Amor |
 | 1 | Ampas y afas |
-| 1 | Anarquía Relacional: |
 | 1 | Android |
 | 1 | Ansiedad |
 | 1 | AntFranquista |

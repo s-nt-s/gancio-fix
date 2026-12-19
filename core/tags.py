@@ -165,7 +165,7 @@ TAGS = MappingProxyType({**{
     ),
     "No monogamia": mkReTag(
         r"No monogamia",
-        r"Poliamor Madrid",
+        r"Poliamor( Madrid)?",
         r"Anarqu[íi]a Relacional:?",
     ),
     "Ateneo la Maliciosa": mkReTag(
@@ -426,7 +426,6 @@ TAGS = MappingProxyType({**{
 }, **mkDataReTag(
     "Auto defensa",
     "Auto gestion",
-    "No monogamia",
     "Orgullo vallekano",
     "Orgullo critico",
     "La uni en la calle",
