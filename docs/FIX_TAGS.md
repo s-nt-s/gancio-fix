@@ -28,7 +28,7 @@
 | 93 | Asesoría abierta |
 | 88 | LGTBIQA+ |
 | 87 | Charla |
-| 79 | Vivienda |
+| 80 | Vivienda |
 | 77 | Costura |
 | 74 | Feminismo |
 | 71 | Baile |
@@ -350,6 +350,7 @@
 | 4 | Renta básica universal |
 | 4 | Salsa |
 | 4 | Salud |
+| 4 | Santuario de animales |
 | 4 | Sputnik |
 | 4 | Techno |
 | 4 | Tecnopolítica |
@@ -418,6 +419,7 @@
 | 3 | Psiquiatría |
 | 3 | Rebelión |
 | 3 | Seguridad integral |
+| 3 | Sin poli |
 | 3 | Socializar |
 | 3 | Solarpunk |
 | 3 | Sostenibilidad |
@@ -435,7 +437,6 @@
 | 2 | Afrobeat |
 | 2 | Akelarre Relacional |
 | 2 | AlKarama |
-| 2 | Alquiler |
 | 2 | Amnistía |
 | 2 | Anarquía |
 | 2 | Antifa |
@@ -456,7 +457,7 @@
 | 2 | CSOAtalaya |
 | 2 | CSSeco |
 | 2 | CSVicenteSoldevilla |
-| 2 | Canariastieneunlimite |
+| 2 | Canarias tiene un limite |
 | 2 | Cartelería |
 | 2 | Carteles |
 | 2 | Casa de campo |
@@ -548,13 +549,12 @@
 | 2 | Pancartas |
 | 2 | Pantallofolia |
 | 2 | Paseo de Jane |
-| 2 | Pensionistas |
+| 2 | Pensiones |
 | 2 | Podcast |
 | 2 | Precariedad |
-| 2 | Programación |
 | 2 | Protectoras |
 | 2 | Python |
-| 2 | Recaudacion para las victimas |
+| 2 | Recaudación |
 | 2 | Reciclar |
 | 2 | Recital |
 | 2 | Recupera el espacio público |
@@ -565,14 +565,11 @@
 | 2 | Ropa |
 | 2 | Ruta teatralizada |
 | 2 | Salvemos nuestros parques |
-| 2 | Santuarios |
-| 2 | Santuarios de animales |
 | 2 | Seminario |
 | 2 | Seminario Euraca |
 | 2 | Sentada |
 | 2 | Showcase |
 | 2 | Sierra |
-| 2 | SinPoli |
 | 2 | Solidaridad Obrera |
 | 2 | Solución para Charo |
 | 2 | Sorteo |
@@ -1137,8 +1134,6 @@
 | 1 | Peluches |
 | 1 | Pensamiento |
 | 1 | Pensamiento crítico |
-| 1 | Pensiones |
-| 1 | PequeñoCineEstudio |
 | 1 | Pero nos dará igual |
 | 1 | Perreo |
 | 1 | Personal temporal |
@@ -1192,7 +1187,6 @@
 | 1 | RebeldíaVallekana |
 | 1 | Reclama Nocturna |
 | 1 | Recogida |
-| 1 | RedSinPoli |
 | 1 | RengadeFreakShow |
 | 1 | Renovación |
 | 1 | Rescate antiespecista |

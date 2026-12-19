@@ -1,7 +1,7 @@
 | # | Place |
 |--:|:----|
 | 19103 | [La Horizontal](https://mad.convoca.la/place/29) |
-| 2012 | [CSO La Rosa](https://mad.convoca.la/place/249) |
+| 2013 | [CSO La Rosa](https://mad.convoca.la/place/249) |
 | 335 | [La Villana de Vallekas](https://mad.convoca.la/place/13) |
 | 209 | [CS La Brecha](https://mad.convoca.la/place/22) |
 | 142 | [Local Anarquista Magdalena](https://mad.convoca.la/place/58) |

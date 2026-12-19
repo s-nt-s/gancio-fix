@@ -75,10 +75,22 @@ RM_TAG = mkReTag(
     r"Madrid",
     r"Luchas?",
     r"M[oó]stoles",
-    r"Programaci[oó]n actividades"
+    r"Programaci[oó]n actividades",
+    r"Programaci[oó]n",
+    r"Pequeño Cine Estudio"
 )
 
 TAGS = MappingProxyType({**{
+    "Recaudación": mkReTag(
+        r"Recaudaci[oó]n( para las victimas)?",
+    ),
+    "Santuario de animales": mkReTag(
+        r"Santuarios?",
+        r"Santuarios? de animales"
+    ),
+    "Sin poli": mkReTag(
+        "(Red )?Sin poli",
+    ),
     "Online": mkReTag(
         r"Campaña Online"
     ),
@@ -425,6 +437,7 @@ TAGS = MappingProxyType({**{
         r"derecho a la vivienda",
         r"Lucha Inquilina",
         r"AVdP",
+        r"Alquiler",
     ),
     "Solidaridad": mkReTag(
         r"Solidaridad",
@@ -434,6 +447,10 @@ TAGS = MappingProxyType({**{
     "Ley trans": mkReTag(
         "Ley trans",
         "Habra Ley Trans"
+    ),
+    "Pensiones": mkReTag(
+        "Pensionistas",
+        "Pensiones"
     ),
     "Migración": mkReTag(
         r"Migraci[óo]n(es)?",
@@ -479,7 +496,7 @@ TAGS = MappingProxyType({**{
     "Orgullo vallekano",
     "Orgullo critico",
     "La uni en la calle",
-    "Canarias tiene un limite"
+    "Canarias tiene un limite",
     "Orgullo critico",
     "Masacre Melilla",
     "Marea blanca",
