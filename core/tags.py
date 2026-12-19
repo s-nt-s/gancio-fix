@@ -97,7 +97,7 @@ TAGS = MappingProxyType({**{
         r"a la huelga",
     ),
     "Taller": mkReTag(
-        r"taller(es)?"
+        r"taller(es)?",
         r"taller intensivo",
         r"taller cocina vegana",
         r"Taller de cuerdas",
@@ -510,5 +510,7 @@ TAGS = MappingProxyType({**{
     "Pasa calles",
     "Auto cuidados",
     "Fridays for future",
-    "Anticapitalismo"
+    "Anticapitalismo",
+    "No mixto",
+    "Serigrafia"
 )})

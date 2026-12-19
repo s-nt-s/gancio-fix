@@ -2,7 +2,7 @@
 
 | # | Tag |
 |--:|:----|
-| 19808 | Taller |
+| 19821 | Taller |
 | 4074 | La horizontal |
 | 1311 | Teatro |
 | 1163 | Transfeminista |
@@ -155,7 +155,6 @@
 | 12 | Exposición |
 | 12 | Fanzine |
 | 12 | Paseo |
-| 12 | Talleres |
 | 12 | Teknokasa |
 | 12 | Yo defiendo este árbol |
 | 11 | Acampada |
@@ -210,6 +209,7 @@
 | 8 | Juegos |
 | 8 | Reivindicar |
 | 8 | Resistencia |
+| 8 | Serigrafia |
 | 8 | Sol tiene inquilinas |
 | 7 | ACAB |
 | 7 | Acampada Sol |
@@ -259,7 +259,7 @@
 | 6 | Literatura |
 | 6 | Madconvocala |
 | 6 | Medioambiente |
-| 6 | NoMixto |
+| 6 | No mixto |
 | 6 | Orgullo loco |
 | 6 | Otoño libertario |
 | 6 | Redes Sociales |
@@ -296,8 +296,6 @@
 | 5 | Marcha |
 | 5 | Musicaendirecto |
 | 5 | Perú |
-| 5 | Serigrafia |
-| 5 | Taller-intensivo |
 | 5 | Tecnología |
 | 5 | Vecinas |
 | 5 | Violencia machista |
@@ -432,7 +430,6 @@
 | 3 | Rebelión |
 | 3 | ResistenciaMigrante |
 | 3 | Seguridad integral |
-| 3 | Serigrafía |
 | 3 | Socializar |
 | 3 | Solarpunk |
 | 3 | Sostenibilidad |
