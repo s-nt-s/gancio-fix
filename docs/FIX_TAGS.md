@@ -31,10 +31,10 @@
 | 77 | Costura |
 | 77 | Vivienda |
 | 74 | Feminismo |
+| 71 | Baile |
 | 70 | Hacklab |
 | 68 | Sanidad pública |
 | 66 | Kafeta |
-| 64 | Baile |
 | 63 | Cine |
 | 61 | Concierto |
 | 60 | CS La Brecha |
@@ -45,7 +45,6 @@
 | 53 | Arte |
 | 53 | CSOA La Enredadera |
 | 53 | Swing |
-| 51 | Baile social |
 | 50 | Rebelión o Extinción |
 | 49 | Rap |
 | 48 | Poesía |

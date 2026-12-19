@@ -390,7 +390,10 @@ TAGS = MappingProxyType({**{
     ),
     "Música": mkReTag(
         r"M[úu]sica( Social)?"
-    )
+    ),
+    "Baile": mkReTag(
+        r"Baile( Social)?"
+    ),
 }, **mkDataReTag(
     "La uni en la calle",
     "Canarias tiene un limite"
@@ -448,7 +451,6 @@ TAGS = MappingProxyType({**{
     "No a la tala",
     "No recortes en Madrid en igualdad",
     "La Villana",
-    "Baile social",
     "Asesoría abierta",
     "Madrid no se vende",
     "Energía comunitaria",
