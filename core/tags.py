@@ -38,24 +38,23 @@ def find_tags(tag: str):
 
 
 def normalize_tag(*tags: str):
-    tags: list[str] = []
+    ok: list[str] = []
     for t in map(str.strip, tags):
         for x in re.split(r"\s+[@#]\s*", t):
             x = re_sp.sub(" ", x).lstrip(" #@").strip()
             if len(x) == 0 or RM_TAG.match(x):
-                print(x)
                 continue
-            ok = find_tags(x)
-            if ok:
-                for o in ok:
-                    if o not in tags:
-                        tags.append(o)
+            match = find_tags(x)
+            if match:
+                for o in match:
+                    if o not in ok:
+                        ok.append(o)
                 continue
             if (" " in x and x == x.upper()) or x == x.lower():
                 x = x.capitalize()
-            if x not in tags:
-                tags.append(x)
-    return tuple(tags)
+            if x not in ok:
+                ok.append(x)
+    return tuple(ok)
 
 
 RM_TAG = mkReTag(
