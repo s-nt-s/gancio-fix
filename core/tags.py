@@ -24,7 +24,7 @@ def mkDataReTag(*args: str):
             r"[oó]",
             r"[uú]",
         ):
-            v = re.sub(x, re.escape(x), v)
+            v = re.sub(x, x, v)
         data[k] = mkReTag(v)
     return data
 

@@ -3,7 +3,7 @@
 | # | Tag |
 |--:|:----|
 | 19810 | Taller |
-| 4062 | La Horizontal |
+| 4074 | La horizontal |
 | 1311 | Teatro |
 | 1163 | Transfeminista |
 | 1054 | Danza |
@@ -16,14 +16,14 @@
 | 152 | Manifestación |
 | 144 | CSO La Rosa |
 | 132 | Palestina |
-| 127 | LaVillana |
+| 127 | La Villana |
 | 114 | Ecologismo |
 | 112 | Cinefórum |
 | 105 | Festival |
 | 100 | PAH Vallekas |
 | 98 | Yoga |
-| 93 | AsesoríaAbierta |
-| 92 | Concentración |
+| 97 | Concentración |
+| 93 | Asesoría abierta |
 | 88 | MusicaSocial |
 | 87 | Charla |
 | 87 | Deporte |
@@ -48,17 +48,17 @@
 | 53 | CSOA La Enredadera |
 | 53 | Swing |
 | 52 | Antifashion |
+| 51 | Baile social |
 | 50 | Rebelión o Extinción |
 | 49 | Rap |
 | 48 | Poesía |
 | 47 | Crisis climática |
-| 46 | BaileSocial |
 | 45 | Antiespecismo |
 | 45 | Fiesta |
 | 44 | Bicicrítica |
 | 42 | La Farma |
 | 40 | Hiphop |
-| 40 | TemploAfro |
+| 40 | Templo Afro |
 | 39 | Anarquismo |
 | 38 | Activismo |
 | 37 | Coser |
@@ -83,7 +83,8 @@
 | 29 | Es la EKO |
 | 29 | Micro abierto |
 | 29 | Música |
-| 29 | OcioLibre |
+| 29 | Ninguna persona es ilegal |
+| 29 | Ocio Libre |
 | 28 | Proyección |
 | 28 | Software Libre |
 | 27 | Artes Marciales |
@@ -97,10 +98,10 @@
 | 26 | Tai-chi Zen |
 | 26 | Tetuán |
 | 24 | Acción comunitaria |
+| 24 | No a la tala |
 | 23 | Danza Contemporánea |
 | 23 | Marxismo |
-| 23 | NOalaTala |
-| 23 | NOrecortesEnMadrid en Igualdad |
+| 23 | No recortes en Madrid en igualdad |
 | 23 | Transformación social |
 | 22 | Ariskas |
 | 22 | Creatividad |
@@ -120,8 +121,7 @@
 | 19 | Crisis ecosocial |
 | 19 | Feminista |
 | 19 | Mercadillo |
-| 19 | Ninguna persona es ilegal |
-| 19 | OrgulloVallekano |
+| 19 | Orgullo vallekano |
 | 19 | Pinchada |
 | 19 | Punk |
 | 19 | Repair café |
@@ -129,23 +129,23 @@
 | 18 | Antimilitarista |
 | 18 | AutoDefensa |
 | 18 | AutoGestion |
-| 18 | SoberaniaTecnologica |
+| 18 | Soberanía tecnológica |
 | 17 | 0day |
 | 17 | Jornada |
 | 17 | Juegos de mesa |
+| 17 | Memoria histórica |
 | 16 | Aniversario 15M |
 | 16 | CSOA La Ferroviaria |
 | 16 | Huelga |
-| 16 | MemoriaHistórica |
 | 16 | NoMonogamia |
 | 16 | Red de Apoyo Laboral |
 | 16 | Reparación |
 | 15 | 8M |
-| 15 | ApoyoMutuo |
+| 15 | Apoyo mutuo |
 | 15 | Autogestión |
 | 15 | Conferencia |
 | 15 | Educación pública |
-| 15 | EscuelaDeLasPeriferias |
+| 15 | Escuela de las periferias |
 | 15 | Formación |
 | 15 | LocalAnarquistaMagdalena |
 | 14 | Actividad familiar |
@@ -161,17 +161,17 @@
 | 13 | Poesia |
 | 13 | Queer |
 | 13 | Regularización |
-| 12 | AprendizajeColectivo |
+| 12 | Aprendizaje colectivo |
 | 12 | Asamblea Abierta |
 | 12 | Ateneo la Maliciosa |
 | 12 | Comedia |
 | 12 | Desahucio |
 | 12 | Exposición |
 | 12 | Fanzine |
-| 12 | La-horizontal |
 | 12 | Paseo |
 | 12 | Talleres |
 | 12 | Teknokasa |
+| 12 | Yo defiendo este árbol |
 | 11 | Acampada |
 | 11 | AntiCarcelarias |
 | 11 | Autodefensa digital |
@@ -188,19 +188,17 @@
 | 11 | Ocio |
 | 11 | PAH |
 | 11 | Protesta |
-| 11 | PuertoDeVallekas |
+| 11 | Puerto de Vallekas |
 | 11 | Vetades |
-| 11 | YoDefiendoEsteArbol |
 | 10 | AntiColonialismo |
 | 10 | Circo |
 | 10 | Cnt |
 | 10 | Decrecimiento |
-| 10 | DerechosHumanosYdelaTierra |
+| 10 | Derechos humanos y de la Tierra |
 | 10 | Encuentro Abierto |
 | 10 | Gratis |
 | 10 | Laboral |
-| 10 | Ningunapersonaesilegal |
-| 10 | SaludMental |
+| 10 | Salud mental |
 | 10 | Show |
 | 10 | Vermut |
 | 10 | XR |
@@ -213,11 +211,11 @@
 | 9 | Mujeres |
 | 9 | PasaCalles |
 | 9 | Rifa |
-| 9 | SoberaníaDigital |
+| 9 | Soberanía digital |
 | 9 | Vallescénikas |
 | 8 | Antigordofobia |
-| 8 | ArteEmergente |
-| 8 | AteneoLibertarioCarabanchelLatina |
+| 8 | Arte emergente |
+| 8 | Ateneo libertario Carabanchel Latina |
 | 8 | BDS Madrid |
 | 8 | CNT AIT Madrid |
 | 8 | Desobediencia Civil |
@@ -226,21 +224,22 @@
 | 8 | Madrid |
 | 8 | Reivindicar |
 | 8 | Resistencia |
-| 8 | SolTieneInquilinas |
+| 8 | Sol tiene inquilinas |
 | 7 | ACAB |
 | 7 | ADNV |
-| 7 | AcampadaSol |
+| 7 | Acampada Sol |
 | 7 | Anibrechario |
 | 7 | Aniversario |
 | 7 | AutoCuidados |
 | 7 | Batalla naval de Vallekas |
 | 7 | Biblioteca |
 | 7 | CSA 3 peces 3 |
+| 7 | Centros de datos |
 | 7 | Cultura |
 | 7 | Curso |
 | 7 | Derechos civiles |
 | 7 | Dj set |
-| 7 | EcologistasEnAcción |
+| 7 | Ecologistas en acción |
 | 7 | Espectaculo |
 | 7 | Fridays For Future |
 | 7 | Gentrificación |
@@ -248,15 +247,15 @@
 | 7 | Impro |
 | 7 | Lesbianas |
 | 7 | Libertaria |
-| 7 | MadridNoSeVende |
+| 7 | Madrid no se vende |
 | 7 | Masculinidades |
 | 7 | Mesa ciudadana |
 | 7 | Privacidad |
-| 7 | RecogidaSolidaria |
-| 7 | RojavaAzadi |
+| 7 | Recogida solidaria |
+| 7 | Rojava Azadi |
 | 7 | Servicios públicos |
 | 7 | Sindicalismo |
-| 7 | SoberaniaComunicativa |
+| 7 | Soberanía comunicativa |
 | 7 | Urbanismo |
 | 7 | derechos LGBTIAQ+ |
 | 6 | Acción directa no violenta |
@@ -265,12 +264,14 @@
 | 6 | Carnaval |
 | 6 | Centrosocial |
 | 6 | Cicloatelier |
-| 6 | CineDeVerano |
+| 6 | Cine de verano |
 | 6 | Comunidad |
+| 6 | Diaspora canaria en brega |
 | 6 | Encuentros de colectivos |
-| 6 | Espacioliberado |
-| 6 | HaciendoBarrio |
+| 6 | Espacio liberado |
+| 6 | Haciendo Barrio |
 | 6 | Humor |
+| 6 | La Caba |
 | 6 | Literatura |
 | 6 | Madconvocala |
 | 6 | Medioambiente |
@@ -278,39 +279,38 @@
 | 6 | Otoño libertario |
 | 6 | Redes Sociales |
 | 6 | Tecnoecologismo |
-| 5 | 12deOctubreNadaQueCelebrar |
+| 5 | 12 de octubre Nada que celebrar |
 | 5 | Aborto |
 | 5 | Agua |
+| 5 | Aka fest |
 | 5 | Akantaros |
-| 5 | AmigosDeLaTierra |
+| 5 | Amigos de la tierra |
 | 5 | AnarquiaRelacional |
 | 5 | Antifranquismo |
 | 5 | Antipunitivismo |
 | 5 | Arte Contemporáneo |
-| 5 | Baile social |
 | 5 | Balfolk |
 | 5 | CSA La Cheli |
 | 5 | Canarias |
+| 5 | Comida de traje |
 | 5 | Comunicación |
-| 5 | Concentracion |
 | 5 | Conciertos |
 | 5 | Cuidados |
 | 5 | Defiende la naturaleza |
-| 5 | Diasporacanariaenbrega |
 | 5 | Drag |
 | 5 | Ecología |
-| 5 | EspacioSeguro |
+| 5 | Espacio seguro |
 | 5 | Excursión |
 | 5 | Folklore |
-| 5 | HacerSindicalismoNoEsDelito |
+| 5 | Hacer sindicalismo no es delito |
 | 5 | Improvisación |
 | 5 | Inteligencia artificial |
 | 5 | Internacionalismo |
 | 5 | Internet |
 | 5 | Labrujula |
 | 5 | Linux |
-| 5 | MadridContraLaLider |
-| 5 | MadridVerdeHabitable |
+| 5 | Madrid contra la Lider |
+| 5 | Madrid verde habitable |
 | 5 | Marcha |
 | 5 | Migraciones |
 | 5 | Migración |
@@ -320,12 +320,12 @@
 | 5 | Serigrafia |
 | 5 | Tecnología |
 | 5 | Vecinas |
-| 5 | ViolenciaMachista |
-| 4 | AcompañamientoJuicio |
+| 5 | Violencia machista |
+| 4 | Acompañamiento juicio |
 | 4 | Actuaciones |
 | 4 | Anarcademia |
 | 4 | Antivivisección |
-| 4 | ApoyoAcción |
+| 4 | Apoyo acción |
 | 4 | BAH |
 | 4 | Barrio |
 | 4 | Bbk+ |
@@ -335,16 +335,15 @@
 | 4 | CSA La Piluka |
 | 4 | Cabaret |
 | 4 | Caja de resistencia |
-| 4 | CentrosDeDatos |
 | 4 | Comics |
-| 4 | ComidaDeTraje |
+| 4 | Comida popular |
 | 4 | Csa |
 | 4 | Defensa del territorio |
 | 4 | Derecho Laboral |
 | 4 | Economía Socialista Libertaria |
 | 4 | Econonía social |
 | 4 | Electrónica |
-| 4 | EskuelitaOkupa |
+| 4 | Eskuelita okupa |
 | 4 | Espacio Vecinal Arganzuela |
 | 4 | FIn al comercio de armas |
 | 4 | Flinta |
@@ -379,27 +378,24 @@
 | 4 | TECHNO |
 | 4 | Tecnopolítica |
 | 4 | Tertulia literaria |
-| 4 | TransiciónEnergética |
+| 4 | Transición energética |
 | 4 | carteoApresxs |
 | 3 | AVdP |
 | 3 | AbrirBrecha |
 | 3 | Actividades familiares |
 | 3 | Agricultura |
-| 3 | AkaFest |
 | 3 | Anarquía relacional |
 | 3 | Antifronteras |
 | 3 | Antimilitarismo |
-| 3 | AteneoRepublicanoDeVallekas |
+| 3 | Ateneo republicano de Vallekas |
 | 3 | Ateneos |
 | 3 | AutoEmpleo |
 | 3 | Barrios |
 | 3 | Bds |
 | 3 | Cacerolada |
 | 3 | Campaña Online |
-| 3 | Centros de Datos |
 | 3 | Certámen |
 | 3 | Cocina |
-| 3 | ComidaPopular |
 | 3 | Concurso abierto |
 | 3 | Congreso |
 | 3 | Cooperativa |
@@ -414,7 +410,7 @@
 | 3 | Ecologìa |
 | 3 | Ecología social |
 | 3 | Editoriales |
-| 3 | EnergíaComunitaria |
+| 3 | Energía comunitaria |
 | 3 | Escuela |
 | 3 | Espacio Común 15M |
 | 3 | Facilitación de asambleas |
@@ -436,9 +432,7 @@
 | 3 | Internacional |
 | 3 | Justicia Transformadora |
 | 3 | Justicia transformativa |
-| 3 | La Caba |
 | 3 | La Prospe |
-| 3 | Lacaba |
 | 3 | Ley trans |
 | 3 | Libertad |
 | 3 | Liza Plataforma Anarquista |
@@ -449,7 +443,7 @@
 | 3 | Mastodon |
 | 3 | Meditación |
 | 3 | Memoria antifacismo |
-| 3 | MemoriaDemocrática |
+| 3 | Memoria democrática |
 | 3 | Mexico |
 | 3 | MujerVidaLibertad |
 | 3 | No a la Guerra |
@@ -459,7 +453,7 @@
 | 3 | Psiquiatría |
 | 3 | Rebelión |
 | 3 | ResistenciaMigrante |
-| 3 | SeguridadIntegral |
+| 3 | Seguridad integral |
 | 3 | Serigrafía |
 | 3 | Socializar |
 | 3 | Solarpunk |
@@ -477,7 +471,6 @@
 | 2 | 26S |
 | 2 | Activismo tecnológico |
 | 2 | Afrobeat |
-| 2 | Akafest |
 | 2 | Akelarre Relacional |
 | 2 | AlKarama |
 | 2 | Alquiler |
@@ -498,7 +491,7 @@
 | 2 | Bolivia |
 | 2 | Bomberos |
 | 2 | Boxeo |
-| 2 | CPKBancarrota |
+| 2 | CPK Bancarrota |
 | 2 | CSOA |
 | 2 | CSOAtalaya |
 | 2 | CSSeco |
@@ -506,8 +499,8 @@
 | 2 | Canariastieneunlimite |
 | 2 | Cartelería |
 | 2 | Carteles |
+| 2 | Casa de campo |
 | 2 | Casa Árabe |
-| 2 | CasaDeCampo |
 | 2 | Caño Roto |
 | 2 | Centros sociales |
 | 2 | Ceuta |
@@ -534,18 +527,18 @@
 | 2 | Ecoaldea |
 | 2 | Ecobloco |
 | 2 | Economía |
-| 2 | EconomíaPopular |
+| 2 | Economía popular |
 | 2 | Ecotopia |
+| 2 | En el cafe |
 | 2 | Encuentro del Libro Comunista |
 | 2 | Encuentro lúdico callejero |
 | 2 | Encuentros |
-| 2 | Enelcafe |
 | 2 | Escucha |
 | 2 | Escuelita |
 | 2 | Espacios para la Participacion |
 | 2 | Exposicion |
 | 2 | FAI |
-| 2 | FiestaDelAgua |
+| 2 | Fiesta del agua |
 | 2 | Filemón |
 | 2 | Gnu |
 | 2 | Grupos escolares |
@@ -570,27 +563,27 @@
 | 2 | LaOllitaMigra |
 | 2 | LaParceria |
 | 2 | Laboratorio |
-| 2 | LenguajeInclusivo |
-| 2 | LeyMordaza |
+| 2 | Lenguaje inclusivo |
+| 2 | Ley mordaza |
 | 2 | Los Derechos se defienden |
 | 2 | MadridAntirracista |
 | 2 | Malabares |
+| 2 | Marea blanca |
 | 2 | Marea de Residencias |
-| 2 | MareaBlanca |
-| 2 | MasacreMelilla |
-| 2 | Mascentrossocialesymasempatia |
+| 2 | Masacre Melilla |
 | 2 | Mortadelo |
-| 2 | MothersRebellion |
+| 2 | Mothers rebellion |
 | 2 | Movilización |
 | 2 | Movimiento Socialista |
 | 2 | Mural |
+| 2 | Más centros sociales y más empatía |
 | 2 | Nakba |
 | 2 | Narrativas Comunitarias |
 | 2 | Networking |
+| 2 | No Chat Control |
+| 2 | No más recortes |
 | 2 | No privatizaciòn |
 | 2 | No violencia |
-| 2 | NoChatControl |
-| 2 | NoMásRecortes |
 | 2 | NoSinPrimaria |
 | 2 | Obrerismo |
 | 2 | Okupa |
@@ -612,14 +605,14 @@
 | 2 | Recaudacion para las victimas |
 | 2 | Reciclar |
 | 2 | Recital |
-| 2 | RecuperaElEspacioPúblico |
+| 2 | Recupera el espacio público |
 | 2 | Reflexión |
 | 2 | Resistencia Mapuche |
 | 2 | Resolución de conflictos |
 | 2 | Revindicación |
 | 2 | Ropa |
 | 2 | Ruta teatralizada |
-| 2 | SalvemosNuestrosParques |
+| 2 | Salvemos nuestros parques |
 | 2 | Santuarios |
 | 2 | Santuarios de animales |
 | 2 | Seminario |
@@ -633,13 +626,13 @@
 | 2 | Solidaria |
 | 2 | Solidaridad |
 | 2 | Solidaridad Obrera |
-| 2 | SolucionParaCharo |
+| 2 | Solución para Charo |
 | 2 | Sorteo |
 | 2 | Tattoo Circus |
 | 2 | Teatrekas |
 | 2 | Teatro político |
 | 2 | Textil |
-| 2 | TrabajadorasSexuales |
+| 2 | Trabajadoras sexuales |
 | 2 | Tragedia |
 | 2 | Utopía |
 | 2 | Vanguardia |
@@ -683,7 +676,7 @@
 | 1 | Alcalá de Henares |
 | 1 | Alemania |
 | 1 | AlianzaMarMenor |
-| 1 | AlquilerSeguro |
+| 1 | Alquiler seguro |
 | 1 | Alternativa |
 | 1 | Aluche |
 | 1 | Amigas de la Tierra |
@@ -813,8 +806,6 @@
 | 1 | Collegiate Shag |
 | 1 | Colorea |
 | 1 | Comedor |
-| 1 | Comida de traje |
-| 1 | Comida popular |
 | 1 | Comida vegetariana |
 | 1 | Compartir |
 | 1 | Compra |
@@ -890,7 +881,6 @@
 | 1 | Distrito104 |
 | 1 | Diversidad cultural |
 | 1 | Diálogo |
-| 1 | Diásporacanariaenbrega |
 | 1 | DíaSinCompras |
 | 1 | EPS |
 | 1 | EcoSocial |
@@ -1053,12 +1043,12 @@
 | 1 | Karmela |
 | 1 | Kawaii |
 | 1 | Kellys |
-| 1 | LAUNIENLACALLE |
 | 1 | La Enjambre |
 | 1 | La Fábrika |
 | 1 | La Latina |
 | 1 | La Pública mola más |
 | 1 | La atenea |
+| 1 | La uni en la calle |
 | 1 | LaCasaDelBarrio |
 | 1 | LaFerro |
 | 1 | LaKalle |
@@ -1072,7 +1062,7 @@
 | 1 | LasSeisDeLaSuiza |
 | 1 | Latina |
 | 1 | Lavapies |
-| 1 | LavapiésAlLímite |
+| 1 | Lavapiés al límite |
 | 1 | Leica |
 | 1 | Lengua |
 | 1 | Lesbiana |
@@ -1122,10 +1112,9 @@
 | 1 | Meditacion |
 | 1 | Melonera |
 | 1 | Memoria |
-| 1 | Memoria histórica |
 | 1 | Mensajeria |
 | 1 | Merienda |
-| 1 | MetroSíPeroNoAsí |
+| 1 | Metro sí pero no así |
 | 1 | Metropolis |
 | 1 | Microteatro |
 | 1 | Migras |
@@ -1166,7 +1155,6 @@
 | 1 | Nicaragua |
 | 1 | Nix |
 | 1 | No a la Pivatizaciòn |
-| 1 | NoALaTala |
 | 1 | NoBorders |
 | 1 | NoEnNuestroNombre |
 | 1 | NoPasarán |
@@ -1424,7 +1412,6 @@
 | 1 | Y_ahora_que |
 | 1 | Yo si te creo |
 | 1 | YoDefiendo |
-| 1 | YoDefiendoEsteÁrbol |
 | 1 | YocCreoEnLaParticipación |
 | 1 | Zambra |
 | 1 | Zapadores |
