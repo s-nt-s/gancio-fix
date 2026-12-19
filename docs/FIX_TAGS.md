@@ -128,6 +128,7 @@
 | 16 | Red de Apoyo Laboral |
 | 16 | Reparación |
 | 15 | 8M |
+| 15 | Acción directa no violenta |
 | 15 | Apoyo mutuo |
 | 15 | Conferencia |
 | 15 | Educación pública |
@@ -212,7 +213,6 @@
 | 8 | Resistencia |
 | 8 | Sol tiene inquilinas |
 | 7 | ACAB |
-| 7 | ADNV |
 | 7 | Acampada Sol |
 | 7 | Anibrechario |
 | 7 | Aniversario |
@@ -244,8 +244,7 @@
 | 7 | Sindicalismo |
 | 7 | Soberanía comunicativa |
 | 7 | Urbanismo |
-| 6 | Acción directa no violenta |
-| 6 | AntiCapitalismo |
+| 6 | Anticapitalismo |
 | 6 | Autoformación |
 | 6 | Carnaval |
 | 6 | Centrosocial |
@@ -399,7 +398,6 @@
 | 3 | Fedifiesta |
 | 3 | Fernanda Laguna |
 | 3 | Ferro |
-| 3 | Formacion en ADNV |
 | 3 | Gala |
 | 3 | Gestión de conflictos |
 | 3 | Gira solidaria |
@@ -645,7 +643,6 @@
 | 1 | Acciòn comunitaria |
 | 1 | Acción |
 | 1 | Acción de apoyo mutuo |
-| 1 | Acción directa |
 | 1 | Actividad |
 | 1 | Actividad Solidaria |
 | 1 | Adicciones |
@@ -915,7 +912,6 @@
 | 1 | Expressión Vocal |
 | 1 | Extractivismo |
 | 1 | FILOSOFÍA |
-| 1 | FIRMACIÓN en Acción Directa No Violenta |
 | 1 | Familias |
 | 1 | Fanfarria |
 | 1 | Fantasmas |

@@ -152,6 +152,13 @@ TAGS = MappingProxyType({**{
         r"CSOA La Casika",
         r"La Casika"
     ),
+    "Acción directa no violenta": mkReTag(
+        r"FIRMACI[Óo]N en Acción Directa No Violenta",
+        r"Formaci[óo]n en ADNV",
+        r"ADNV",
+        r"acción directa no violenta",
+        r"acción directa"
+    ),
     "No monogamia": mkReTag(
         r"No monogamia",
         r"Poliamor Madrid",
@@ -500,4 +507,5 @@ TAGS = MappingProxyType({**{
     "Pasa calles",
     "Auto cuidados",
     "Fridays for future",
+    "Anticapitalismo"
 )})
