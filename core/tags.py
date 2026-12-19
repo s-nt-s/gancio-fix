@@ -72,6 +72,7 @@ RM_TAG = mkReTag(
     r"Intensivo",
     r"Evento Semanal",
     r"Tetu[aá]n",
+    r"Madrid"
 )
 
 TAGS = MappingProxyType({**{
@@ -302,7 +303,8 @@ TAGS = MappingProxyType({**{
         r"Docentes LGTB[QI\+]*",
         r"Memoria Feminista Interseccional LGTB[QIA\+]*",
         r"Docentes LGTB[QIA\+]*",
-        r"Colectivo Bisexual Taberna Bi"
+        r"Colectivo Bisexual Taberna Bi",
+        r"derechos LGBT[QIA\+]*"
     ),
     "Radio": mkReTag(
         r"Radio Libre",
@@ -495,4 +497,7 @@ TAGS = MappingProxyType({**{
     "Metro sí pero no así",
     "Alquiler seguro",
     "La brujula",
+    "Pasa calles",
+    "Auto cuidados",
+    "Fridays for future",
 )})

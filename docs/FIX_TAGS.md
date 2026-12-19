@@ -26,8 +26,8 @@
 | 98 | Yoga |
 | 97 | Concentración |
 | 93 | Asesoría abierta |
+| 88 | LGTBIQA+ |
 | 87 | Charla |
-| 82 | LGTBIQA+ |
 | 77 | Costura |
 | 77 | Vivienda |
 | 74 | Feminismo |
@@ -196,7 +196,7 @@
 | 9 | Evento Solidario |
 | 9 | Libros |
 | 9 | Mujeres |
-| 9 | PasaCalles |
+| 9 | Pasa calles |
 | 9 | Rifa |
 | 9 | Soberanía digital |
 | 9 | Vallescénikas |
@@ -208,7 +208,6 @@
 | 8 | Desobediencia Civil |
 | 8 | Fediverso |
 | 8 | Juegos |
-| 8 | Madrid |
 | 8 | Reivindicar |
 | 8 | Resistencia |
 | 8 | Sol tiene inquilinas |
@@ -217,7 +216,7 @@
 | 7 | Acampada Sol |
 | 7 | Anibrechario |
 | 7 | Aniversario |
-| 7 | AutoCuidados |
+| 7 | Auto cuidados |
 | 7 | Batalla naval |
 | 7 | Biblioteca |
 | 7 | CSA 3 peces 3 |
@@ -228,7 +227,7 @@
 | 7 | Dj set |
 | 7 | Ecologistas en acción |
 | 7 | Espectaculo |
-| 7 | Fridays For Future |
+| 7 | Fridays for future |
 | 7 | Gentrificación |
 | 7 | Homenaje |
 | 7 | Impro |
@@ -245,7 +244,6 @@
 | 7 | Sindicalismo |
 | 7 | Soberanía comunicativa |
 | 7 | Urbanismo |
-| 7 | derechos LGBTIAQ+ |
 | 6 | Acción directa no violenta |
 | 6 | AntiCapitalismo |
 | 6 | Autoformación |
