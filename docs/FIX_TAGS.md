@@ -28,8 +28,8 @@
 | 93 | Asesoría abierta |
 | 88 | LGTBIQA+ |
 | 87 | Charla |
+| 79 | Vivienda |
 | 77 | Costura |
-| 77 | Vivienda |
 | 74 | Feminismo |
 | 71 | Baile |
 | 70 | Hacklab |
@@ -104,6 +104,7 @@
 | 20 | Ilustración |
 | 20 | Nomoda |
 | 20 | Participación |
+| 19 | Antimilitarista |
 | 19 | Antirrepresivo |
 | 19 | CSOA la casika |
 | 19 | Clandestino |
@@ -115,7 +116,6 @@
 | 19 | Punk |
 | 19 | Repair café |
 | 18 | Antifascista |
-| 18 | Antimilitarista |
 | 18 | Auto defensa |
 | 18 | Soberanía tecnológica |
 | 17 | 0day |
@@ -139,6 +139,7 @@
 | 14 | Antif |
 | 14 | Derechos humanos |
 | 14 | Justicia climatíca |
+| 14 | Migración |
 | 14 | Performance |
 | 14 | Radio |
 | 13 | Espectáculo |
@@ -185,7 +186,6 @@
 | 10 | Gratis |
 | 10 | IA |
 | 10 | Laboral |
-| 10 | Migración |
 | 10 | Salud mental |
 | 10 | Show |
 | 10 | Vermut |
@@ -333,6 +333,7 @@
 | 4 | Irán |
 | 4 | Juego |
 | 4 | Justicia restaurativa |
+| 4 | Justicia transformadora |
 | 4 | Karaoke |
 | 4 | Kurdistán |
 | 4 | Laboratorio ciudadano |
@@ -377,6 +378,7 @@
 | 3 | Delirio |
 | 3 | Dependencia |
 | 3 | Durruti |
+| 3 | Economía |
 | 3 | Editoriales |
 | 3 | Energía comunitaria |
 | 3 | Escuela |
@@ -397,14 +399,10 @@
 | 3 | Infancia y juventud |
 | 3 | Intercambio de libros |
 | 3 | Internacional |
-| 3 | Justicia Transformadora |
-| 3 | Justicia transformativa |
 | 3 | La Prospe |
 | 3 | Ley trans |
 | 3 | Libertad |
 | 3 | Liza Plataforma Anarquista |
-| 3 | Lucha Inquilina |
-| 3 | MEDSAP |
 | 3 | Malaletra |
 | 3 | Manualidades |
 | 3 | Mastodon |
@@ -412,14 +410,12 @@
 | 3 | Memoria antifacismo |
 | 3 | Memoria democrática |
 | 3 | Mexico |
-| 3 | MujerVidaLibertad |
+| 3 | Mujer vida libertad |
 | 3 | No a la Guerra |
 | 3 | OVT |
 | 3 | Política |
-| 3 | Programación actividades |
 | 3 | Psiquiatría |
 | 3 | Rebelión |
-| 3 | ResistenciaMigrante |
 | 3 | Seguridad integral |
 | 3 | Socializar |
 | 3 | Solarpunk |
@@ -431,7 +427,6 @@
 | 3 | Trueque |
 | 3 | Turquía |
 | 3 | Ucrania |
-| 3 | Vivotecnia |
 | 2 | 14D |
 | 2 | 23F |
 | 2 | 26S |
@@ -440,10 +435,8 @@
 | 2 | Akelarre Relacional |
 | 2 | AlKarama |
 | 2 | Alquiler |
-| 2 | AltoElFuegoYA |
 | 2 | Amnistía |
 | 2 | Anarquía |
-| 2 | Antiespecista |
 | 2 | Antifa |
 | 2 | Argentina |
 | 2 | Artesanía |
@@ -481,8 +474,7 @@
 | 2 | Crónicas |
 | 2 | Cuerpo |
 | 2 | Cuetacuentos |
-| 2 | CulturaMigrante |
-| 2 | Defensa Personal |
+| 2 | Defensa personal |
 | 2 | Democracia |
 | 2 | Derechos sociales |
 | 2 | Desalojo |
@@ -492,8 +484,6 @@
 | 2 | EACC |
 | 2 | Ecoaldea |
 | 2 | Ecobloco |
-| 2 | Economía |
-| 2 | Economía popular |
 | 2 | Ecotopia |
 | 2 | En el cafe |
 | 2 | Encuentro del Libro Comunista |
@@ -506,7 +496,7 @@
 | 2 | FAI |
 | 2 | Fiesta del agua |
 | 2 | Filemón |
-| 2 | Gnu |
+| 2 | GNU |
 | 2 | Grupos escolares |
 | 2 | Hacking |
 | 2 | Halloween |
@@ -522,15 +512,13 @@
 | 2 | Kawin |
 | 2 | Kontracorriente |
 | 2 | Kurdistan |
+| 2 | La Parceria |
 | 2 | La Yuntera |
 | 2 | La laboratoria |
-| 2 | LaOllitaMigra |
-| 2 | LaParceria |
 | 2 | Laboratorio |
 | 2 | Lenguaje inclusivo |
 | 2 | Ley mordaza |
 | 2 | Los Derechos se defienden |
-| 2 | MadridAntirracista |
 | 2 | Malabares |
 | 2 | Marea blanca |
 | 2 | Marea de Residencias |
@@ -547,11 +535,11 @@
 | 2 | No Chat Control |
 | 2 | No más recortes |
 | 2 | No privatizaciòn |
+| 2 | No sin primaria |
 | 2 | No violencia |
-| 2 | NoSinPrimaria |
 | 2 | Obrerismo |
 | 2 | Okupa |
-| 2 | OllaComún |
+| 2 | Olla común |
 | 2 | Openstreetmap |
 | 2 | Orgullo critico |
 | 2 | Palenque |
@@ -584,8 +572,6 @@
 | 2 | Showcase |
 | 2 | Sierra |
 | 2 | SinPoli |
-| 2 | Sindicato Vivienda Carabanchel |
-| 2 | Sindicato de Vivienda de Tetuán |
 | 2 | Solidaria |
 | 2 | Solidaridad |
 | 2 | Solidaridad Obrera |
@@ -1131,8 +1117,6 @@
 | 1 | Odio |
 | 1 | Oi! |
 | 1 | Okupacion |
-| 1 | OllitaMigra |
-| 1 | Ollitamigrante |
 | 1 | Openday |
 | 1 | Oprimidos |
 | 1 | Orgullo |

@@ -74,7 +74,8 @@ RM_TAG = mkReTag(
     r"Tetu[aá]n",
     r"Madrid",
     r"Luchas?",
-    r"M[oó]stoles"
+    r"M[oó]stoles",
+    r"Programaci[oó]n actividades"
 )
 
 TAGS = MappingProxyType({**{
@@ -190,7 +191,9 @@ TAGS = MappingProxyType({**{
         r"(Salud|Sanidad) P[úu]blica",
         r"Salvemos La Sanidad P[úU]blica Madrid",
         r"Yo Defiendo Sanidad P[úU]blica",
-        r"MuEvete Por La Sanidad P[úU]blica 26 MAR"
+        r"MuEvete Por La Sanidad P[úU]blica 26 MAR",
+        r"MEDSAP",
+        r"Marea Blanca"
     ),
     "Educación pública": mkReTag(
         r"SALVEMOS LA EDUCACI[óO]N P[úU]BLICA",
@@ -202,7 +205,13 @@ TAGS = MappingProxyType({**{
         "coser",
         "costura"
     ),
+    "Cartelería": mkReTag(
+        "Carteler[ií]a",
+        "Cartel"
+    ),
     "Antiespecismo": mkReTag(
+        r"Antiespecista",
+        r"Vivotecnia",
         r"Cerremos Vivotecnia Por Los Animales",
         r"Cerremos Vivotecnia",
         r"Stop Animal Testing",
@@ -214,6 +223,7 @@ TAGS = MappingProxyType({**{
         r"Animales en Laboratorio"
     ),
     "Antirracismo": mkReTag(
+        r"Madrid Antirracista",
         r"Antir r?acismo",
         r"descolonic[ée]monos",
         r"Asamblea descolonic[eé]monos",
@@ -396,7 +406,7 @@ TAGS = MappingProxyType({**{
         r"Comisión 8M",
     ),
     "Antimilitarista": mkReTag(
-        r"anti militarista"
+        r"anti militarista",
         r"Alto El Fuego YA",
         r"Desarma Madrid",
         r"Stop Re Arm Europe"
@@ -408,19 +418,25 @@ TAGS = MappingProxyType({**{
     "Vivienda": mkReTag(
         r"Vivienda es derecho",
         r"Organizaci[oó]n de Vivienda Tetuán",
-        "Sindicato Vivienda Carabanchel"
+        r"Sindicato Vivienda Carabanchel",
         r"Sindicato de Vivienda de Tetu[aá]n",
-        "Asamblea de Vivienda del Pilar",
-        "asamblea de vivienda de villalba",
-        "derecho a la vivienda",
-        "AVdP",
+        r"Asamblea de Vivienda del Pilar",
+        r"asamblea de vivienda de villalba",
+        r"derecho a la vivienda",
+        r"Lucha Inquilina",
+        r"AVdP",
     ),
     "Ley trans": mkReTag(
         "Ley trans",
         "Habra Ley Trans"
     ),
     "Migración": mkReTag(
-        r"Migraci[óo]n(es)?"
+        r"Migraci[óo]n(es)?",
+        r"Resistencia Migrante",
+        r"Cultura Migrante",
+        r"La Ollita Migra",
+        r"Ollita Migra",
+        r"Ollita migrante"
     ),
     "Música": mkReTag(
         r"M[úu]sica( Social)?",
@@ -443,8 +459,16 @@ TAGS = MappingProxyType({**{
     ),
     "Ecología": mkReTag(
         r"Ecolog[iìí]a( social)?"
+    ),
+    "Justicia transformadora": mkReTag(
+        "Justicia transformativa",
+        "Justicia Transformadora"
+    ),
+    "Economía": mkReTag(
+        "Econom[ií]a( popular)?",
     )
 }, **mkDataReTag(
+    "GNU",
     "Auto defensa",
     "Auto gestion",
     "Orgullo vallekano",
@@ -457,7 +481,6 @@ TAGS = MappingProxyType({**{
     "Ley mordaza",
     "Lenguaje inclusivo",
     "En el cafe",
-    "Economía popular",
     "Acompañamiento juicio",
     "Transición energética",
     "Eskuelita okupa",
@@ -537,4 +560,9 @@ TAGS = MappingProxyType({**{
     "Techno",
     "Aarteo a presxs",
     "Abrir brecha",
+    "Mujer vida libertad",
+    "Defensa personal",
+    "La Parceria",
+    "No sin primaria",
+    "Olla común",
 )})
