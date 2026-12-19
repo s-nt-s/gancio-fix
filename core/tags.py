@@ -67,7 +67,8 @@ RM_TAG = mkReTag(
     r"sierra Oeste",
     r"Arganzuela",
     r"ciudad lineal"
-    r"Acci[oó]n"
+    r"Acci[oó]n",
+    r"Valle[ck]as"
 )
 
 TAGS = MappingProxyType({**{
@@ -169,6 +170,11 @@ TAGS = MappingProxyType({**{
         r"Plataforma De Vallekas Por La Educaci[oó]n P[uú]blica",
         r"menos lectivas",
     ),
+    "Costural": mkReTag(
+        "Antifashion",
+        "coser",
+        "costura"
+    ),
     "Antiespecismo": mkReTag(
         r"Cerremos Vivotecnia Por Los Animales",
         r"Cerremos Vivotecnia",
@@ -230,7 +236,7 @@ TAGS = MappingProxyType({**{
     "Conversatorio": mkReTag(
         "concersatorio",
     ),
-    "Batalla naval de Vallekas": mkReTag(
+    "Batalla naval": mkReTag(
         r"Batalla Naval VK",
         r"Cofrad[ií]a Marinera De Vallekas",
         r"Vallekas Puerto De Mar"

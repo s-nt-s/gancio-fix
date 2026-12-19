@@ -28,17 +28,16 @@
 | 87 | Charla |
 | 87 | Deporte |
 | 82 | LGTBIQA+ |
+| 77 | Costural |
 | 77 | Vivienda |
 | 74 | Feminismo |
 | 70 | Hacklab |
 | 68 | Sanidad pública |
-| 67 | Vallekas |
 | 66 | Kafeta |
 | 64 | Baile |
 | 63 | Cine |
 | 61 | Concierto |
 | 60 | CS La Brecha |
-| 58 | Costura |
 | 57 | Antirracismo |
 | 56 | Club de lectura |
 | 56 | Veganismo |
@@ -46,7 +45,6 @@
 | 53 | Arte |
 | 53 | CSOA La Enredadera |
 | 53 | Swing |
-| 52 | Antifashion |
 | 51 | Baile social |
 | 50 | Rebelión o Extinción |
 | 49 | Rap |
@@ -60,7 +58,6 @@
 | 40 | Templo Afro |
 | 39 | Anarquismo |
 | 38 | Activismo |
-| 37 | Coser |
 | 37 | Presentación libro |
 | 37 | Reciclado textil |
 | 36 | Ateneo |
@@ -229,7 +226,7 @@
 | 7 | Anibrechario |
 | 7 | Aniversario |
 | 7 | AutoCuidados |
-| 7 | Batalla naval de Vallekas |
+| 7 | Batalla naval |
 | 7 | Biblioteca |
 | 7 | CSA 3 peces 3 |
 | 7 | Centros de datos |
