@@ -2,7 +2,7 @@
 
 | # | Tag |
 |--:|:----|
-| 19810 | Taller |
+| 19808 | Taller |
 | 4074 | La horizontal |
 | 1311 | Teatro |
 | 1163 | Transfeminista |
@@ -300,6 +300,7 @@
 | 5 | Musicaendirecto |
 | 5 | Perú |
 | 5 | Serigrafia |
+| 5 | Taller-intensivo |
 | 5 | Tecnología |
 | 5 | Vecinas |
 | 5 | Violencia machista |
@@ -763,7 +764,6 @@
 | 1 | CentroCulturalUsera |
 | 1 | Chakra |
 | 1 | Checas |
-| 1 | Ciclotaller |
 | 1 | Ciencia Ciudadana |
 | 1 | CierreIncineradora |
 | 1 | Cine Español |
@@ -1313,8 +1313,6 @@
 | 1 | Tai-chi |
 | 1 | Taibo |
 | 1 | Tall |
-| 1 | Taller Web |
-| 1 | TallerDeCuerdas |
 | 1 | Tapas |
 | 1 | Tarajal |
 | 1 | TarajalNoolvidamos |

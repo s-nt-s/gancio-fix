@@ -97,8 +97,12 @@ TAGS = MappingProxyType({**{
         r"a la huelga",
     ),
     "Taller": mkReTag(
+        r"taller(es)?"
         r"taller intensivo",
         r"taller cocina vegana",
+        r"Taller de cuerdas",
+        r"Taller Web",
+        r"Ciclo taller",
     ),
     "CS La Brecha": mkReTag(
         "CS La Brecha",
