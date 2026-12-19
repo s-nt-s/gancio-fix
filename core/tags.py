@@ -151,8 +151,10 @@ TAGS = MappingProxyType({**{
         r"CSOA La Casika",
         r"La Casika"
     ),
-    "Poliamor": mkReTag(
-        r"Poliamor Madrid"
+    "No monogamia": mkReTag(
+        r"No monogamia",
+        r"Poliamor Madrid",
+        r"Anarqu[íi]a Relacional:?",
     ),
     "Ateneo la Maliciosa": mkReTag(
         r"Ateneo La Maliciosa",
@@ -393,11 +395,12 @@ TAGS = MappingProxyType({**{
         "Ley trans",
         "Habra Ley Trans"
     ),
-    "Anarquía relacional": mkReTag(
-        "Anarquía relacional:?"
+    "Migración": mkReTag(
+        r"Migraci[óo]n(es)?"
     ),
     "Música": mkReTag(
-        r"M[úu]sica( Social)?"
+        r"M[úu]sica( Social)?",
+        r"Conciertos?",
     ),
     "Baile": mkReTag(
         r"Baile( Social)?"
@@ -408,6 +411,9 @@ TAGS = MappingProxyType({**{
         r"Danzas Tradicionales"
     )
 }, **mkDataReTag(
+    "Auto defensa",
+    "Auto gestion",
+    "No monogamia",
     "Orgullo vallekano",
     "Orgullo critico",
     "La uni en la calle",
@@ -487,5 +493,6 @@ TAGS = MappingProxyType({**{
     "Trabajadoras sexuales",
     "Lavapiés al límite",
     "Metro sí pero no así",
-    "Alquiler seguro"
+    "Alquiler seguro",
+    "La brujula",
 )})

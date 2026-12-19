@@ -12,7 +12,7 @@
 | 707 | Clases |
 | 654 | Infantil |
 | 641 | Coro |
-| 176 | Música |
+| 240 | Música |
 | 170 | Asamblea |
 | 152 | Manifestación |
 | 144 | CSO La Rosa |
@@ -36,7 +36,6 @@
 | 68 | Sanidad pública |
 | 66 | Kafeta |
 | 63 | Cine |
-| 61 | Concierto |
 | 60 | CS La Brecha |
 | 57 | Antirracismo |
 | 56 | Club de lectura |
@@ -61,6 +60,7 @@
 | 37 | Reciclado textil |
 | 36 | Ateneo |
 | 36 | JAM |
+| 33 | Auto gestion |
 | 33 | Carabanchel |
 | 33 | Encuentro |
 | 33 | JAMLLECAS |
@@ -115,8 +115,7 @@
 | 19 | Repair café |
 | 18 | Antifascista |
 | 18 | Antimilitarista |
-| 18 | AutoDefensa |
-| 18 | AutoGestion |
+| 18 | Auto defensa |
 | 18 | Soberanía tecnológica |
 | 17 | 0day |
 | 17 | Jornada |
@@ -125,12 +124,11 @@
 | 16 | Aniversario 15M |
 | 16 | CSOA La Ferroviaria |
 | 16 | Huelga |
-| 16 | NoMonogamia |
+| 16 | No monogamia |
 | 16 | Red de Apoyo Laboral |
 | 16 | Reparación |
 | 15 | 8M |
 | 15 | Apoyo mutuo |
-| 15 | Autogestión |
 | 15 | Conferencia |
 | 15 | Educación pública |
 | 15 | Escuela de las periferias |
@@ -141,7 +139,6 @@
 | 14 | Derechos humanos |
 | 14 | Justicia climatíca |
 | 14 | Performance |
-| 14 | Poliamor |
 | 14 | Radio |
 | 13 | Espectáculo |
 | 13 | Libro |
@@ -157,6 +154,7 @@
 | 12 | Exposición |
 | 12 | Fanzine |
 | 12 | Paseo |
+| 12 | PoliamorMadrid |
 | 12 | Talleres |
 | 12 | Teknokasa |
 | 12 | Yo defiendo este árbol |
@@ -186,6 +184,7 @@
 | 10 | Encuentro Abierto |
 | 10 | Gratis |
 | 10 | Laboral |
+| 10 | Migración |
 | 10 | Salud mental |
 | 10 | Show |
 | 10 | Vermut |
@@ -233,6 +232,7 @@
 | 7 | Gentrificación |
 | 7 | Homenaje |
 | 7 | Impro |
+| 7 | La brujula |
 | 7 | Lesbianas |
 | 7 | Libertaria |
 | 7 | Madrid no se vende |
@@ -266,6 +266,7 @@
 | 6 | NoMixto |
 | 6 | Orgullo loco |
 | 6 | Otoño libertario |
+| 6 | Poliamor |
 | 6 | Redes Sociales |
 | 6 | Tecnoecologismo |
 | 5 | 12 de octubre Nada que celebrar |
@@ -283,7 +284,6 @@
 | 5 | Canarias |
 | 5 | Comida de traje |
 | 5 | Comunicación |
-| 5 | Conciertos |
 | 5 | Cuidados |
 | 5 | Defiende la naturaleza |
 | 5 | Drag |
@@ -296,13 +296,10 @@
 | 5 | Inteligencia artificial |
 | 5 | Internacionalismo |
 | 5 | Internet |
-| 5 | Labrujula |
 | 5 | Linux |
 | 5 | Madrid contra la Lider |
 | 5 | Madrid verde habitable |
 | 5 | Marcha |
-| 5 | Migraciones |
-| 5 | Migración |
 | 5 | Musicaendirecto |
 | 5 | Perú |
 | 5 | Serigrafia |
@@ -372,7 +369,6 @@
 | 3 | AbrirBrecha |
 | 3 | Actividades familiares |
 | 3 | Agricultura |
-| 3 | Anarquía relacional |
 | 3 | Antifronteras |
 | 3 | Antimilitarismo |
 | 3 | Ateneo republicano de Vallekas |
@@ -465,6 +461,7 @@
 | 2 | AltoElFuegoYA |
 | 2 | Amnistía |
 | 2 | Anarquía |
+| 2 | Anarquía relacional |
 | 2 | Antiespecista |
 | 2 | Antifa |
 | 2 | Argentina |
@@ -545,7 +542,6 @@
 | 2 | Kawin |
 | 2 | Kontracorriente |
 | 2 | Kurdistan |
-| 2 | La Brújula |
 | 2 | La Yuntera |
 | 2 | La laboratoria |
 | 2 | LaOllitaMigra |
@@ -671,6 +667,7 @@
 | 1 | Amistad |
 | 1 | Amor |
 | 1 | Ampas y afas |
+| 1 | Anarquía Relacional: |
 | 1 | Android |
 | 1 | Ansiedad |
 | 1 | AntFranquista |
