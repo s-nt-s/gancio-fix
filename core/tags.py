@@ -426,6 +426,11 @@ TAGS = MappingProxyType({**{
         r"Lucha Inquilina",
         r"AVdP",
     ),
+    "Solidaridad": mkReTag(
+        r"Solidaridad",
+        r"Solidaria",
+        r"Actividad Solidaria"
+    ),
     "Ley trans": mkReTag(
         "Ley trans",
         "Habra Ley Trans"

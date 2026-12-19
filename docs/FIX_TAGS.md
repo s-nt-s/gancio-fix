@@ -298,6 +298,7 @@
 | 5 | Marcha |
 | 5 | Musicaendirecto |
 | 5 | Perú |
+| 5 | Solidaridad |
 | 5 | Tecnología |
 | 5 | Vecinas |
 | 5 | Violencia machista |
@@ -572,8 +573,6 @@
 | 2 | Showcase |
 | 2 | Sierra |
 | 2 | SinPoli |
-| 2 | Solidaria |
-| 2 | Solidaridad |
 | 2 | Solidaridad Obrera |
 | 2 | Solución para Charo |
 | 2 | Sorteo |
@@ -613,7 +612,6 @@
 | 1 | Acción |
 | 1 | Acción de apoyo mutuo |
 | 1 | Actividad |
-| 1 | Actividad Solidaria |
 | 1 | Adicciones |
 | 1 | Adolescentes |
 | 1 | Agenda |
