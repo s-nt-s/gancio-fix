@@ -12,6 +12,7 @@
 | 707 | Clases |
 | 654 | Infantil |
 | 641 | Coro |
+| 176 | Música |
 | 170 | Asamblea |
 | 152 | Manifestación |
 | 144 | CSO La Rosa |
@@ -24,7 +25,6 @@
 | 98 | Yoga |
 | 97 | Concentración |
 | 93 | Asesoría abierta |
-| 88 | MusicaSocial |
 | 87 | Charla |
 | 87 | Deporte |
 | 82 | LGTBIQA+ |
@@ -36,7 +36,6 @@
 | 66 | Kafeta |
 | 64 | Baile |
 | 63 | Cine |
-| 62 | Musica |
 | 61 | Concierto |
 | 60 | CS La Brecha |
 | 58 | Costura |
@@ -82,7 +81,6 @@
 | 29 | Comida vegana |
 | 29 | Es la EKO |
 | 29 | Micro abierto |
-| 29 | Música |
 | 29 | Ninguna persona es ilegal |
 | 29 | Ocio Libre |
 | 28 | Proyección |

@@ -381,6 +381,9 @@ TAGS = MappingProxyType({**{
     ),
     "Anarquía relacional": mkReTag(
         "Anarquía relacional:?"
+    ),
+    "Música": mkReTag(
+        r"M[úu]sica( Social)?"
     )
 }, **mkDataReTag(
     "La uni en la calle",
