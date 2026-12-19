@@ -78,6 +78,9 @@ RM_TAG = mkReTag(
 )
 
 TAGS = MappingProxyType({**{
+    "Online": mkReTag(
+        r"Campaña Online"
+    ),
     "Renta básica universal": mkReTag(
         r"Renta b[aá]sica universal( e incondicional)?",
         r"RBUI?"
@@ -437,6 +440,9 @@ TAGS = MappingProxyType({**{
     "Mesa redonda": mkReTag(
         r"Mesas? redondas?",
         r"Jornada y mesas? redondas?"
+    ),
+    "Ecología": mkReTag(
+        r"Ecolog[iìí]a( social)?"
     )
 }, **mkDataReTag(
     "Auto defensa",
@@ -452,7 +458,6 @@ TAGS = MappingProxyType({**{
     "Lenguaje inclusivo",
     "En el cafe",
     "Economía popular",
-    "Ecología",
     "Acompañamiento juicio",
     "Transición energética",
     "Eskuelita okupa",
@@ -531,5 +536,5 @@ TAGS = MappingProxyType({**{
     "CSA",
     "Techno",
     "Aarteo a presxs",
-    "Abrir brecha"
+    "Abrir brecha",
 )})

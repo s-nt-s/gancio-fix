@@ -180,6 +180,7 @@
 | 10 | Cnt |
 | 10 | Decrecimiento |
 | 10 | Derechos humanos y de la Tierra |
+| 10 | Ecología |
 | 10 | Encuentro Abierto |
 | 10 | Gratis |
 | 10 | IA |
@@ -237,6 +238,7 @@
 | 7 | Madrid no se vende |
 | 7 | Masculinidades |
 | 7 | Mesa ciudadana |
+| 7 | Online |
 | 7 | Privacidad |
 | 7 | Recogida solidaria |
 | 7 | Rojava Azadi |
@@ -283,7 +285,6 @@
 | 5 | Cuidados |
 | 5 | Defiende la naturaleza |
 | 5 | Drag |
-| 5 | Ecología |
 | 5 | Espacio seguro |
 | 5 | Excursión |
 | 5 | Folklore |
@@ -339,7 +340,6 @@
 | 4 | Livecoding |
 | 4 | Makers |
 | 4 | Okupación |
-| 4 | Online |
 | 4 | Organización |
 | 4 | Passacalle |
 | 4 | Paz |
@@ -353,7 +353,7 @@
 | 4 | Tecnopolítica |
 | 4 | Transición energética |
 | 4 | carteoApresxs |
-| 3 | AbrirBrecha |
+| 3 | Abrir brecha |
 | 3 | Actividades familiares |
 | 3 | Agricultura |
 | 3 | Antifronteras |
@@ -364,7 +364,6 @@
 | 3 | Barrios |
 | 3 | Bds |
 | 3 | Cacerolada |
-| 3 | Campaña Online |
 | 3 | Certámen |
 | 3 | Cocina |
 | 3 | Concurso abierto |
@@ -378,8 +377,6 @@
 | 3 | Delirio |
 | 3 | Dependencia |
 | 3 | Durruti |
-| 3 | Ecologìa |
-| 3 | Ecología social |
 | 3 | Editoriales |
 | 3 | Energía comunitaria |
 | 3 | Escuela |
