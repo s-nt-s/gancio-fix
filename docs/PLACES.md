@@ -1,15 +1,15 @@
 | # | Place |
 |--:|:----|
 | 19103 | [La Horizontal](https://mad.convoca.la/place/29) |
-| 2011 | [CSO La Rosa](https://mad.convoca.la/place/249) |
-| 333 | [La Villana de Vallekas](https://mad.convoca.la/place/13) |
+| 2012 | [CSO La Rosa](https://mad.convoca.la/place/249) |
+| 335 | [La Villana de Vallekas](https://mad.convoca.la/place/13) |
 | 209 | [CS La Brecha](https://mad.convoca.la/place/22) |
 | 142 | [Local Anarquista Magdalena](https://mad.convoca.la/place/58) |
 | 135 | [Online](https://mad.convoca.la/place/15) |
 | 105 | [CSOA La Ferroviaria](https://mad.convoca.la/place/11) |
 | 104 | [CSOA La Enredadera de Tetuán](https://mad.convoca.la/place/42) |
+| 96 | [ESLA Eko](https://mad.convoca.la/place/4) |
 | 95 | [CSA La Tabacalera](https://mad.convoca.la/place/5) |
-| 94 | [ESLA Eko](https://mad.convoca.la/place/4) |
 | 92 | [Librería malaletra](https://mad.convoca.la/place/1313) |
 | 82 | [Ateneo La Maliciosa](https://mad.convoca.la/place/33) |
 | 68 | [Ateneo Libertario Carabanchel-Latina (ESLA Eko. 2ª planta Ateneo)](https://mad.convoca.la/place/934) |
@@ -25,13 +25,13 @@
 | 21 | [Centro de Salud Abrantes](https://mad.convoca.la/place/34) |
 | 18 | [Ateneo Popular de Collado Villalba](https://mad.convoca.la/place/209) |
 | 16 | [Recinto Ferial Arganzuela, Esplanada Madrid Rio](https://mad.convoca.la/place/131) |
+| 15 | [Congreso de los Diputados](https://mad.convoca.la/place/18) |
 | 15 | [Fundación Anselmo Lorenzo](https://mad.convoca.la/place/32) |
 | 15 | [Librería Santander](https://mad.convoca.la/place/81) |
-| 14 | [Congreso de los Diputados](https://mad.convoca.la/place/18) |
 | 14 | [Parque Amós Acero](https://mad.convoca.la/place/281) |
+| 13 | [OCSI, Organización de Cooperación y Solidaridad Internacional](https://mad.convoca.la/place/199) |
 | 13 | [CSO La Enredadera](https://mad.convoca.la/place/286) |
 | 13 | [CNT AIT Madrid](https://mad.convoca.la/place/1002) |
-| 12 | [OCSI, Organización de Cooperación y Solidaridad Internacional](https://mad.convoca.la/place/199) |
 | 12 | [Vetades](https://mad.convoca.la/place/1327) |
 | 11 | [Glorieta de Atocha](https://mad.convoca.la/place/7) |
 | 11 | [CSA La Piluka](https://mad.convoca.la/place/1331) |
@@ -45,15 +45,16 @@
 | 8 | [Asamblea de Madrid](https://mad.convoca.la/place/12) |
 | 8 | [CSA  Tres Peces Tres](https://mad.convoca.la/place/63) |
 | 8 | [Teatro del Barrio](https://mad.convoca.la/place/180) |
+| 8 | [Espacio Afro (C/Cáceres, 49) <M> Delicias](https://mad.convoca.la/place/268) |
 | 7 | [CSO La Animosa](https://mad.convoca.la/place/52) |
 | 7 | [Lavapies](https://mad.convoca.la/place/55) |
 | 7 | [Ayuntamiento de Madrid. Esquina Paseo del Prado con calle de Alcalá](https://mad.convoca.la/place/65) |
 | 7 | [CSO La CasiKa](https://mad.convoca.la/place/76) |
 | 7 | [Museo Reina Sofía](https://mad.convoca.la/place/109) |
 | 7 | [Plaza de Callao](https://mad.convoca.la/place/115) |
-| 7 | [Espacio Afro (C/Cáceres, 49) <M> Delicias](https://mad.convoca.la/place/268) |
 | 7 | [Ateneo Libertario Carabanchel Latina - ESLA Eko](https://mad.convoca.la/place/1319) |
 | 7 | [CNT-AIT Alcalá de Henares](https://mad.convoca.la/place/1393) |
+| 7 | [La Caba](https://mad.convoca.la/place/1483) |
 | 6 | [Plaza vieja](https://mad.convoca.la/place/48) |
 | 6 | [CS Paseo Emperial](https://mad.convoca.la/place/69) |
 | 6 | [CABA](https://mad.convoca.la/place/84) |
@@ -72,7 +73,6 @@
 | 5 | [ESLA Eko. 2ª planta Ateneo.](https://mad.convoca.la/place/756) |
 | 5 | [Plaza de las Palomas](https://mad.convoca.la/place/1340) |
 | 5 | [Huerta La Gordoloba](https://mad.convoca.la/place/1377) |
-| 5 | [La Caba](https://mad.convoca.la/place/1483) |
 | 4 | [Cuesta de Moyano](https://mad.convoca.la/place/23) |
 | 4 | [Junta de Puente de Vallecas](https://mad.convoca.la/place/26) |
 | 4 | [Parque de las Siete Tetas](https://mad.convoca.la/place/73) |
@@ -554,3 +554,5 @@
 | 1 | [La Trueca](https://mad.convoca.la/place/1586) |
 | 1 | [Donde Nora](https://mad.convoca.la/place/1587) |
 | 1 | [Metro Alto de Extremadura](https://mad.convoca.la/place/1588) |
+| 1 | [Juzgados de Plaza Castilla](https://mad.convoca.la/place/1589) |
+| 1 | [Esta Es Una Plaza](https://mad.convoca.la/place/1590) |

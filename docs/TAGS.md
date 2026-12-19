@@ -1,10 +1,10 @@
-2026-12-15
+2026-12-19
 
 | # | Tag |
 |--:|:----|
-| 19801 | [Taller](https://mad.convoca.la/tag/Taller) |
+| 19803 | [Taller](https://mad.convoca.la/tag/Taller) |
 | 4062 | [La Horizontal](https://mad.convoca.la/tag/La%20Horizontal) |
-| 1162 | [Transfeminista](https://mad.convoca.la/tag/Transfeminista) |
+| 1163 | [Transfeminista](https://mad.convoca.la/tag/Transfeminista) |
 | 1053 | [Danza](https://mad.convoca.la/tag/Danza) |
 | 1050 | [Investigación del movimiento](https://mad.convoca.la/tag/Investigaci%C3%B3n%20del%20movimiento) |
 | 1016 | [Máscaras](https://mad.convoca.la/tag/M%C3%A1scaras) |
@@ -15,29 +15,29 @@
 | 170 | [Asamblea](https://mad.convoca.la/tag/Asamblea) |
 | 152 | [Manifestación](https://mad.convoca.la/tag/Manifestaci%C3%B3n) |
 | 127 | [CSOLaRosa](https://mad.convoca.la/tag/CSOLaRosa) |
-| 126 | [LaVillana](https://mad.convoca.la/tag/LaVillana) |
+| 127 | [LaVillana](https://mad.convoca.la/tag/LaVillana) |
 | 116 | [Palestina](https://mad.convoca.la/tag/Palestina) |
 | 114 | [Ecologismo](https://mad.convoca.la/tag/Ecologismo) |
 | 105 | [Festival](https://mad.convoca.la/tag/Festival) |
 | 100 | [PAH Vallekas](https://mad.convoca.la/tag/PAH%20Vallekas) |
 | 96 | [Yoga](https://mad.convoca.la/tag/Yoga) |
 | 93 | [AsesoríaAbierta](https://mad.convoca.la/tag/Asesor%C3%ADaAbierta) |
-| 91 | [Concentración](https://mad.convoca.la/tag/Concentraci%C3%B3n) |
+| 92 | [Concentración](https://mad.convoca.la/tag/Concentraci%C3%B3n) |
 | 90 | [Cineforum](https://mad.convoca.la/tag/Cineforum) |
 | 88 | [MusicaSocial](https://mad.convoca.la/tag/MusicaSocial) |
 | 87 | [Charla](https://mad.convoca.la/tag/Charla) |
 | 87 | [Deporte](https://mad.convoca.la/tag/Deporte) |
-| 78 | [LGTBIQA+](https://mad.convoca.la/tag/LGTBIQA%2B) |
-| 66 | [Vallekas](https://mad.convoca.la/tag/Vallekas) |
+| 79 | [LGTBIQA+](https://mad.convoca.la/tag/LGTBIQA%2B) |
+| 67 | [Vallekas](https://mad.convoca.la/tag/Vallekas) |
+| 65 | [Hacklab](https://mad.convoca.la/tag/Hacklab) |
 | 64 | [Baile](https://mad.convoca.la/tag/Baile) |
-| 64 | [Hacklab](https://mad.convoca.la/tag/Hacklab) |
 | 63 | [Vivienda](https://mad.convoca.la/tag/Vivienda) |
 | 62 | [Cine](https://mad.convoca.la/tag/Cine) |
 | 61 | [Concierto](https://mad.convoca.la/tag/Concierto) |
 | 58 | [Costura](https://mad.convoca.la/tag/Costura) |
 | 58 | [Musica](https://mad.convoca.la/tag/Musica) |
+| 57 | [Kafeta](https://mad.convoca.la/tag/Kafeta) |
 | 56 | [CSLaBrecha](https://mad.convoca.la/tag/CSLaBrecha) |
-| 56 | [Kafeta](https://mad.convoca.la/tag/Kafeta) |
 | 56 | [SanidadPública](https://mad.convoca.la/tag/SanidadP%C3%BAblica) |
 | 55 | [Debate](https://mad.convoca.la/tag/Debate) |
 | 53 | [CSOALaEnredadera](https://mad.convoca.la/tag/CSOALaEnredadera) |
@@ -49,8 +49,8 @@
 | 46 | [Arte](https://mad.convoca.la/tag/Arte) |
 | 46 | [BaileSocial](https://mad.convoca.la/tag/BaileSocial) |
 | 44 | [Bicicrítica](https://mad.convoca.la/tag/Bicicr%C3%ADtica) |
+| 43 | [Fiesta](https://mad.convoca.la/tag/Fiesta) |
 | 41 | [#ArrancaLaFarma](https://mad.convoca.la/tag/%23ArrancaLaFarma) |
-| 41 | [Fiesta](https://mad.convoca.la/tag/Fiesta) |
 | 41 | [Poesía](https://mad.convoca.la/tag/Poes%C3%ADa) |
 | 40 | [#TemploAfro](https://mad.convoca.la/tag/%23TemploAfro) |
 | 40 | [#hiphop](https://mad.convoca.la/tag/%23hiphop) |
@@ -73,9 +73,9 @@
 | 32 | [Canto](https://mad.convoca.la/tag/Canto) |
 | 32 | [Comida](https://mad.convoca.la/tag/Comida) |
 | 32 | [Evento Semanal](https://mad.convoca.la/tag/Evento%20Semanal) |
+| 32 | [Participación Comunitaria](https://mad.convoca.la/tag/Participaci%C3%B3n%20Comunitaria) |
 | 32 | [Presentación](https://mad.convoca.la/tag/Presentaci%C3%B3n) |
 | 31 | [Bienvenida](https://mad.convoca.la/tag/Bienvenida) |
-| 31 | [Participación Comunitaria](https://mad.convoca.la/tag/Participaci%C3%B3n%20Comunitaria) |
 | 29 | [Documental](https://mad.convoca.la/tag/Documental) |
 | 29 | [OcioLibre](https://mad.convoca.la/tag/OcioLibre) |
 | 28 | [Proyección](https://mad.convoca.la/tag/Proyecci%C3%B3n) |
@@ -134,15 +134,16 @@
 | 17 | [0day](https://mad.convoca.la/tag/0day) |
 | 17 | [Jornada](https://mad.convoca.la/tag/Jornada) |
 | 17 | [Juegos de mesa](https://mad.convoca.la/tag/Juegos%20de%20mesa) |
+| 17 | [Mercadillo](https://mad.convoca.la/tag/Mercadillo) |
 | 17 | [MicroAbierto](https://mad.convoca.la/tag/MicroAbierto) |
 | 17 | [swingmadrid](https://mad.convoca.la/tag/swingmadrid) |
 | 16 | [MemoriaHistórica](https://mad.convoca.la/tag/MemoriaHist%C3%B3rica) |
-| 16 | [Mercadillo](https://mad.convoca.la/tag/Mercadillo) |
 | 16 | [NoMonogamia](https://mad.convoca.la/tag/NoMonogamia) |
 | 16 | [Red de Apoyo Laboral](https://mad.convoca.la/tag/Red%20de%20Apoyo%20Laboral) |
 | 16 | [Reparación](https://mad.convoca.la/tag/Reparaci%C3%B3n) |
 | 16 | [antimilitarista](https://mad.convoca.la/tag/antimilitarista) |
 | 15 | [#SalvemosLaSanidadPUblicaMadrid](https://mad.convoca.la/tag/%23SalvemosLaSanidadPUblicaMadrid) |
+| 15 | [Antirracismo](https://mad.convoca.la/tag/Antirracismo) |
 | 15 | [ApoyoMutuo](https://mad.convoca.la/tag/ApoyoMutuo) |
 | 15 | [Arganzuela](https://mad.convoca.la/tag/Arganzuela) |
 | 15 | [Autogestión](https://mad.convoca.la/tag/Autogesti%C3%B3n) |
@@ -151,16 +152,17 @@
 | 15 | [Formación](https://mad.convoca.la/tag/Formaci%C3%B3n) |
 | 15 | [LocalAnarquistaMagdalena](https://mad.convoca.la/tag/LocalAnarquistaMagdalena) |
 | 14 | [Actividad familiar](https://mad.convoca.la/tag/Actividad%20familiar) |
-| 14 | [Antirracismo](https://mad.convoca.la/tag/Antirracismo) |
 | 14 | [Justicia climatíca](https://mad.convoca.la/tag/Justicia%20climat%C3%ADca) |
 | 14 | [antif](https://mad.convoca.la/tag/antif) |
 | 13 | [#feminismos](https://mad.convoca.la/tag/%23feminismos) |
 | 13 | [Espectáculo](https://mad.convoca.la/tag/Espect%C3%A1culo) |
+| 13 | [Queer](https://mad.convoca.la/tag/Queer) |
 | 13 | [libro](https://mad.convoca.la/tag/libro) |
 | 13 | [movimientos sociales](https://mad.convoca.la/tag/movimientos%20sociales) |
 | 13 | [poesia](https://mad.convoca.la/tag/poesia) |
 | 12 | [Actividad Infantil](https://mad.convoca.la/tag/Actividad%20Infantil) |
 | 12 | [AprendizajeColectivo](https://mad.convoca.la/tag/AprendizajeColectivo) |
+| 12 | [Asamblea Abierta](https://mad.convoca.la/tag/Asamblea%20Abierta) |
 | 12 | [CSOALaCasika](https://mad.convoca.la/tag/CSOALaCasika) |
 | 12 | [Comedia](https://mad.convoca.la/tag/Comedia) |
 | 12 | [Desahucio](https://mad.convoca.la/tag/Desahucio) |
@@ -168,7 +170,6 @@
 | 12 | [La Rosa](https://mad.convoca.la/tag/La%20Rosa) |
 | 12 | [Paseo](https://mad.convoca.la/tag/Paseo) |
 | 12 | [PoliamorMadrid](https://mad.convoca.la/tag/PoliamorMadrid) |
-| 12 | [Queer](https://mad.convoca.la/tag/Queer) |
 | 12 | [Teknokasa](https://mad.convoca.la/tag/Teknokasa) |
 | 12 | [la-horizontal](https://mad.convoca.la/tag/la-horizontal) |
 | 12 | [talleres](https://mad.convoca.la/tag/talleres) |
@@ -177,7 +178,6 @@
 | 11 | [#ecofeminismo](https://mad.convoca.la/tag/%23ecofeminismo) |
 | 11 | [Acampada](https://mad.convoca.la/tag/Acampada) |
 | 11 | [AntiCarcelarias](https://mad.convoca.la/tag/AntiCarcelarias) |
-| 11 | [Asamblea Abierta](https://mad.convoca.la/tag/Asamblea%20Abierta) |
 | 11 | [AteneoLaMaliciosa](https://mad.convoca.la/tag/AteneoLaMaliciosa) |
 | 11 | [Autodefensa digital](https://mad.convoca.la/tag/Autodefensa%20digital) |
 | 11 | [Bicicletada](https://mad.convoca.la/tag/Bicicletada) |
@@ -220,6 +220,7 @@
 | 9 | [Mujeres](https://mad.convoca.la/tag/Mujeres) |
 | 9 | [PasaCalles](https://mad.convoca.la/tag/PasaCalles) |
 | 9 | [Rap](https://mad.convoca.la/tag/Rap) |
+| 9 | [Rifa](https://mad.convoca.la/tag/Rifa) |
 | 9 | [SoberaníaDigital](https://mad.convoca.la/tag/Soberan%C3%ADaDigital) |
 | 9 | [actividades](https://mad.convoca.la/tag/actividades) |
 | 9 | [anarquista](https://mad.convoca.la/tag/anarquista) |
@@ -236,13 +237,13 @@
 | 8 | [Libros](https://mad.convoca.la/tag/Libros) |
 | 8 | [Reivindicar](https://mad.convoca.la/tag/Reivindicar) |
 | 8 | [Resistencia](https://mad.convoca.la/tag/Resistencia) |
-| 8 | [Rifa](https://mad.convoca.la/tag/Rifa) |
 | 8 | [SolTieneInquilinas](https://mad.convoca.la/tag/SolTieneInquilinas) |
 | 7 | [#CerremosVivotecniaPorLosAnimales](https://mad.convoca.la/tag/%23CerremosVivotecniaPorLosAnimales) |
 | 7 | [#microabierto](https://mad.convoca.la/tag/%23microabierto) |
 | 7 | [ACAB](https://mad.convoca.la/tag/ACAB) |
 | 7 | [ADNV](https://mad.convoca.la/tag/ADNV) |
 | 7 | [Anibrechario](https://mad.convoca.la/tag/Anibrechario) |
+| 7 | [AntiRepresivo](https://mad.convoca.la/tag/AntiRepresivo) |
 | 7 | [AutoCuidados](https://mad.convoca.la/tag/AutoCuidados) |
 | 7 | [CSOALaFerroviaria](https://mad.convoca.la/tag/CSOALaFerroviaria) |
 | 7 | [CrisiClimatica](https://mad.convoca.la/tag/CrisiClimatica) |
@@ -263,6 +264,7 @@
 | 7 | [Sindicalismo](https://mad.convoca.la/tag/Sindicalismo) |
 | 7 | [SoberaniaComunicativa](https://mad.convoca.la/tag/SoberaniaComunicativa) |
 | 7 | [Urbanismo](https://mad.convoca.la/tag/Urbanismo) |
+| 7 | [aniversario](https://mad.convoca.la/tag/aniversario) |
 | 7 | [biblioteca](https://mad.convoca.la/tag/biblioteca) |
 | 7 | [club de lectura](https://mad.convoca.la/tag/club%20de%20lectura) |
 | 7 | [derechos LGBTIAQ+](https://mad.convoca.la/tag/derechos%20LGBTIAQ%2B) |
@@ -271,10 +273,10 @@
 | 7 | [impro](https://mad.convoca.la/tag/impro) |
 | 6 | [AcampadaSol](https://mad.convoca.la/tag/AcampadaSol) |
 | 6 | [AntiCapitalismo](https://mad.convoca.la/tag/AntiCapitalismo) |
-| 6 | [AntiRepresivo](https://mad.convoca.la/tag/AntiRepresivo) |
 | 6 | [Carnaval](https://mad.convoca.la/tag/Carnaval) |
 | 6 | [Cicloatelier](https://mad.convoca.la/tag/Cicloatelier) |
 | 6 | [CineDeVerano](https://mad.convoca.la/tag/CineDeVerano) |
+| 6 | [Encuentros de colectivos](https://mad.convoca.la/tag/Encuentros%20de%20colectivos) |
 | 6 | [Espacioliberado](https://mad.convoca.la/tag/Espacioliberado) |
 | 6 | [ExtinctionRebellion](https://mad.convoca.la/tag/ExtinctionRebellion) |
 | 6 | [Literatura](https://mad.convoca.la/tag/Literatura) |
@@ -286,7 +288,6 @@
 | 6 | [Redes Sociales](https://mad.convoca.la/tag/Redes%20Sociales) |
 | 6 | [Tecnoecologismo](https://mad.convoca.la/tag/Tecnoecologismo) |
 | 6 | [acción directa no violenta](https://mad.convoca.la/tag/acci%C3%B3n%20directa%20no%20violenta) |
-| 6 | [aniversario](https://mad.convoca.la/tag/aniversario) |
 | 6 | [autoformación](https://mad.convoca.la/tag/autoformaci%C3%B3n) |
 | 6 | [centrosocial](https://mad.convoca.la/tag/centrosocial) |
 | 6 | [humor](https://mad.convoca.la/tag/humor) |
@@ -312,7 +313,6 @@
 | 5 | [Drag](https://mad.convoca.la/tag/Drag) |
 | 5 | [Ecología](https://mad.convoca.la/tag/Ecolog%C3%ADa) |
 | 5 | [Educación pública](https://mad.convoca.la/tag/Educaci%C3%B3n%20p%C3%BAblica) |
-| 5 | [Encuentros de colectivos](https://mad.convoca.la/tag/Encuentros%20de%20colectivos) |
 | 5 | [EspacioSeguro](https://mad.convoca.la/tag/EspacioSeguro) |
 | 5 | [Gaza](https://mad.convoca.la/tag/Gaza) |
 | 5 | [HacerSindicalismoNoEsDelito](https://mad.convoca.la/tag/HacerSindicalismoNoEsDelito) |
@@ -338,6 +338,7 @@
 | 5 | [excursión](https://mad.convoca.la/tag/excursi%C3%B3n) |
 | 5 | [folklore](https://mad.convoca.la/tag/folklore) |
 | 5 | [inteligencia artificial](https://mad.convoca.la/tag/inteligencia%20artificial) |
+| 5 | [labrujula](https://mad.convoca.la/tag/labrujula) |
 | 5 | [linux](https://mad.convoca.la/tag/linux) |
 | 5 | [migración](https://mad.convoca.la/tag/migraci%C3%B3n) |
 | 5 | [musicaendirecto](https://mad.convoca.la/tag/musicaendirecto) |
@@ -348,6 +349,7 @@
 | 4 | [#microabierto #poesía #música #arte #teatro](https://mad.convoca.la/tag/%23microabierto%20%23poes%C3%ADa%20%23m%C3%BAsica%20%23arte%20%23teatro) |
 | 4 | [#música](https://mad.convoca.la/tag/%23m%C3%BAsica) |
 | 4 | [8M](https://mad.convoca.la/tag/8M) |
+| 4 | [AcompañamientoJuicio](https://mad.convoca.la/tag/Acompa%C3%B1amientoJuicio) |
 | 4 | [Actuaciones](https://mad.convoca.la/tag/Actuaciones) |
 | 4 | [Anarcademia](https://mad.convoca.la/tag/Anarcademia) |
 | 4 | [Antivivisección](https://mad.convoca.la/tag/Antivivisecci%C3%B3n) |
@@ -362,6 +364,7 @@
 | 4 | [CSATresPeces](https://mad.convoca.la/tag/CSATresPeces) |
 | 4 | [CSLaCheli](https://mad.convoca.la/tag/CSLaCheli) |
 | 4 | [Cabaret](https://mad.convoca.la/tag/Cabaret) |
+| 4 | [Caja de resistencia](https://mad.convoca.la/tag/Caja%20de%20resistencia) |
 | 4 | [CentrosDeDatos](https://mad.convoca.la/tag/CentrosDeDatos) |
 | 4 | [ColectivoBisexualTabernaBi](https://mad.convoca.la/tag/ColectivoBisexualTabernaBi) |
 | 4 | [Comics](https://mad.convoca.la/tag/Comics) |
@@ -396,6 +399,7 @@
 | 4 | [RENTA BÁSICA UNIVERSAL](https://mad.convoca.la/tag/RENTA%20B%C3%81SICA%20UNIVERSAL) |
 | 4 | [RadioLibre](https://mad.convoca.la/tag/RadioLibre) |
 | 4 | [RadioVallekas](https://mad.convoca.la/tag/RadioVallekas) |
+| 4 | [RegularizaciónYa](https://mad.convoca.la/tag/Regularizaci%C3%B3nYa) |
 | 4 | [Relatos](https://mad.convoca.la/tag/Relatos) |
 | 4 | [Salud](https://mad.convoca.la/tag/Salud) |
 | 4 | [ServiciosPúblicos](https://mad.convoca.la/tag/ServiciosP%C3%BAblicos) |
@@ -407,8 +411,10 @@
 | 4 | [Vecinas](https://mad.convoca.la/tag/Vecinas) |
 | 4 | [Vegano](https://mad.convoca.la/tag/Vegano) |
 | 4 | [asambleafeministaagz](https://mad.convoca.la/tag/asambleafeministaagz) |
+| 4 | [barrio](https://mad.convoca.la/tag/barrio) |
 | 4 | [bbk+](https://mad.convoca.la/tag/bbk%2B) |
 | 4 | [carteoApresxs](https://mad.convoca.la/tag/carteoApresxs) |
+| 4 | [comunidad](https://mad.convoca.la/tag/comunidad) |
 | 4 | [defensa del territorio](https://mad.convoca.la/tag/defensa%20del%20territorio) |
 | 4 | [folk](https://mad.convoca.la/tag/folk) |
 | 4 | [freepalestine](https://mad.convoca.la/tag/freepalestine) |
@@ -419,7 +425,6 @@
 | 4 | [justicia restaurativa](https://mad.convoca.la/tag/justicia%20restaurativa) |
 | 4 | [karaoke](https://mad.convoca.la/tag/karaoke) |
 | 4 | [laboratorio ciudadano](https://mad.convoca.la/tag/laboratorio%20ciudadano) |
-| 4 | [labrujula](https://mad.convoca.la/tag/labrujula) |
 | 4 | [libertario](https://mad.convoca.la/tag/libertario) |
 | 4 | [livecoding](https://mad.convoca.la/tag/livecoding) |
 | 4 | [makers](https://mad.convoca.la/tag/makers) |
@@ -442,7 +447,6 @@
 | 3 | [3peces3](https://mad.convoca.la/tag/3peces3) |
 | 3 | [AVdP](https://mad.convoca.la/tag/AVdP) |
 | 3 | [AbrirBrecha](https://mad.convoca.la/tag/AbrirBrecha) |
-| 3 | [AcompañamientoJuicio](https://mad.convoca.la/tag/Acompa%C3%B1amientoJuicio) |
 | 3 | [Actividades familiares](https://mad.convoca.la/tag/Actividades%20familiares) |
 | 3 | [ActoPublico](https://mad.convoca.la/tag/ActoPublico) |
 | 3 | [Agricultura](https://mad.convoca.la/tag/Agricultura) |
@@ -450,7 +454,6 @@
 | 3 | [AutoEmpleo](https://mad.convoca.la/tag/AutoEmpleo) |
 | 3 | [Barrios](https://mad.convoca.la/tag/Barrios) |
 | 3 | [Bds](https://mad.convoca.la/tag/Bds) |
-| 3 | [Caja de resistencia](https://mad.convoca.la/tag/Caja%20de%20resistencia) |
 | 3 | [Campaña Online](https://mad.convoca.la/tag/Campa%C3%B1a%20Online) |
 | 3 | [Centros de Datos](https://mad.convoca.la/tag/Centros%20de%20Datos) |
 | 3 | [Certámen](https://mad.convoca.la/tag/Cert%C3%A1men) |
@@ -505,7 +508,6 @@
 | 3 | [Perú](https://mad.convoca.la/tag/Per%C3%BA) |
 | 3 | [Programación actividades](https://mad.convoca.la/tag/Programaci%C3%B3n%20actividades) |
 | 3 | [RegularizaciónExtraordinaria](https://mad.convoca.la/tag/Regularizaci%C3%B3nExtraordinaria) |
-| 3 | [RegularizaciónYa](https://mad.convoca.la/tag/Regularizaci%C3%B3nYa) |
 | 3 | [SaludPublica](https://mad.convoca.la/tag/SaludPublica) |
 | 3 | [SeguridadIntegral](https://mad.convoca.la/tag/SeguridadIntegral) |
 | 3 | [Serigrafía](https://mad.convoca.la/tag/Serigraf%C3%ADa) |
@@ -522,9 +524,7 @@
 | 3 | [antifronteras](https://mad.convoca.la/tag/antifronteras) |
 | 3 | [antimilitarismo](https://mad.convoca.la/tag/antimilitarismo) |
 | 3 | [ateneos](https://mad.convoca.la/tag/ateneos) |
-| 3 | [barrio](https://mad.convoca.la/tag/barrio) |
 | 3 | [cacerolada](https://mad.convoca.la/tag/cacerolada) |
-| 3 | [comunidad](https://mad.convoca.la/tag/comunidad) |
 | 3 | [crítica](https://mad.convoca.la/tag/cr%C3%ADtica) |
 | 3 | [derechos animales](https://mad.convoca.la/tag/derechos%20animales) |
 | 3 | [editoriales](https://mad.convoca.la/tag/editoriales) |
@@ -537,6 +537,7 @@
 | 3 | [huelga11N](https://mad.convoca.la/tag/huelga11N) |
 | 3 | [igualdad](https://mad.convoca.la/tag/igualdad) |
 | 3 | [justicia transformativa](https://mad.convoca.la/tag/justicia%20transformativa) |
+| 3 | [lacaba](https://mad.convoca.la/tag/lacaba) |
 | 3 | [libertad](https://mad.convoca.la/tag/libertad) |
 | 3 | [malaletra](https://mad.convoca.la/tag/malaletra) |
 | 3 | [memoria antifacismo](https://mad.convoca.la/tag/memoria%20antifacismo) |
@@ -599,6 +600,7 @@
 | 2 | [CasaDeCampo](https://mad.convoca.la/tag/CasaDeCampo) |
 | 2 | [Caño Roto](https://mad.convoca.la/tag/Ca%C3%B1o%20Roto) |
 | 2 | [Cerremos Vivotecnia](https://mad.convoca.la/tag/Cerremos%20Vivotecnia) |
+| 2 | [Ceuta](https://mad.convoca.la/tag/Ceuta) |
 | 2 | [CineLatino](https://mad.convoca.la/tag/CineLatino) |
 | 2 | [Cineclub](https://mad.convoca.la/tag/Cineclub) |
 | 2 | [Convivencia](https://mad.convoca.la/tag/Convivencia) |
@@ -940,7 +942,6 @@
 | 1 | [Centro Cultural Paco Rabal](https://mad.convoca.la/tag/Centro%20Cultural%20Paco%20Rabal) |
 | 1 | [CentroComunitarioGuatemala](https://mad.convoca.la/tag/CentroComunitarioGuatemala) |
 | 1 | [CentroCulturalUsera](https://mad.convoca.la/tag/CentroCulturalUsera) |
-| 1 | [Ceuta](https://mad.convoca.la/tag/Ceuta) |
 | 1 | [Ciclotaller](https://mad.convoca.la/tag/Ciclotaller) |
 | 1 | [Ciencia Ciudadana](https://mad.convoca.la/tag/Ciencia%20Ciudadana) |
 | 1 | [CierreIncineradora](https://mad.convoca.la/tag/CierreIncineradora) |
@@ -1476,7 +1477,6 @@
 | 1 | [kafe](https://mad.convoca.la/tag/kafe) |
 | 1 | [kellys](https://mad.convoca.la/tag/kellys) |
 | 1 | [la atenea](https://mad.convoca.la/tag/la%20atenea) |
-| 1 | [lacaba](https://mad.convoca.la/tag/lacaba) |
 | 1 | [lacabrera](https://mad.convoca.la/tag/lacabrera) |
 | 1 | [lavapies](https://mad.convoca.la/tag/lavapies) |
 | 1 | [lengua](https://mad.convoca.la/tag/lengua) |
@@ -1497,6 +1497,7 @@
 | 1 | [meditacion](https://mad.convoca.la/tag/meditacion) |
 | 1 | [memoria](https://mad.convoca.la/tag/memoria) |
 | 1 | [mensajeria](https://mad.convoca.la/tag/mensajeria) |
+| 1 | [merienda](https://mad.convoca.la/tag/merienda) |
 | 1 | [microteatro](https://mad.convoca.la/tag/microteatro) |
 | 1 | [mimo](https://mad.convoca.la/tag/mimo) |
 | 1 | [montaña](https://mad.convoca.la/tag/monta%C3%B1a) |
