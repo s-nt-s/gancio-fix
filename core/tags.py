@@ -72,10 +72,16 @@ RM_TAG = mkReTag(
     r"Intensivo",
     r"Evento Semanal",
     r"Tetu[aá]n",
-    r"Madrid"
+    r"Madrid",
+    r"Luchas?",
+    r"M[oó]stoles"
 )
 
 TAGS = MappingProxyType({**{
+    "Renta básica universal": mkReTag(
+        r"Renta b[aá]sica universal( e incondicional)?",
+        r"RBUI?"
+    ),
     "CSO La Rosa": mkReTag(
         "CSO La Rosa",
         "La Rosa",
@@ -131,6 +137,7 @@ TAGS = MappingProxyType({**{
     ),
     "Club de lectura": mkReTag(
         r"(Club|Grupo) de lectura",
+        r"Tertulia literaria",
     ),
     "Es la EKO": mkReTag(
         r"ES LA EKO",
@@ -402,7 +409,8 @@ TAGS = MappingProxyType({**{
         r"Sindicato de Vivienda de Tetu[aá]n",
         "Asamblea de Vivienda del Pilar",
         "asamblea de vivienda de villalba",
-        "derecho a la vivienda"
+        "derecho a la vivienda",
+        "AVdP",
     ),
     "Ley trans": mkReTag(
         "Ley trans",
@@ -422,6 +430,13 @@ TAGS = MappingProxyType({**{
         r"Danza",
         r"Danza Contempor[aá]nea",
         r"Danzas Tradicionales"
+    ),
+    "IA": mkReTag(
+        "inteligencia artificial"
+    ),
+    "Mesa redonda": mkReTag(
+        r"Mesas? redondas?",
+        r"Jornada y mesas? redondas?"
     )
 }, **mkDataReTag(
     "Auto defensa",
@@ -512,5 +527,9 @@ TAGS = MappingProxyType({**{
     "Fridays for future",
     "Anticapitalismo",
     "No mixto",
-    "Serigrafia"
+    "Serigrafia",
+    "CSA",
+    "Techno",
+    "Aarteo a presxs",
+    "Abrir brecha"
 )})

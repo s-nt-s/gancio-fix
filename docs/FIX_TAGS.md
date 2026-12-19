@@ -37,8 +37,8 @@
 | 66 | Kafeta |
 | 63 | Cine |
 | 60 | CS La Brecha |
+| 60 | Club de lectura |
 | 57 | Antirracismo |
-| 56 | Club de lectura |
 | 56 | Veganismo |
 | 55 | Debate |
 | 53 | Arte |
@@ -87,6 +87,7 @@
 | 26 | Sindicato de inquilinas |
 | 26 | Tai-chi Zen |
 | 24 | Acción comunitaria |
+| 24 | Mesa redonda |
 | 24 | No a la tala |
 | 23 | Marxismo |
 | 23 | No recortes en Madrid en igualdad |
@@ -101,7 +102,6 @@
 | 20 | Conversatorio |
 | 20 | Educación |
 | 20 | Ilustración |
-| 20 | Mesa redonda |
 | 20 | Nomoda |
 | 20 | Participación |
 | 19 | Antirrepresivo |
@@ -182,6 +182,7 @@
 | 10 | Derechos humanos y de la Tierra |
 | 10 | Encuentro Abierto |
 | 10 | Gratis |
+| 10 | IA |
 | 10 | Laboral |
 | 10 | Migración |
 | 10 | Salud mental |
@@ -274,6 +275,7 @@
 | 5 | Antipunitivismo |
 | 5 | Arte Contemporáneo |
 | 5 | Balfolk |
+| 5 | CSA |
 | 5 | CSA La Cheli |
 | 5 | Canarias |
 | 5 | Comida de traje |
@@ -287,7 +289,6 @@
 | 5 | Folklore |
 | 5 | Hacer sindicalismo no es delito |
 | 5 | Improvisación |
-| 5 | Inteligencia artificial |
 | 5 | Internacionalismo |
 | 5 | Internet |
 | 5 | Linux |
@@ -315,7 +316,6 @@
 | 4 | Caja de resistencia |
 | 4 | Comics |
 | 4 | Comida popular |
-| 4 | Csa |
 | 4 | Defensa del territorio |
 | 4 | Derecho Laboral |
 | 4 | Economía Socialista Libertaria |
@@ -328,10 +328,8 @@
 | 4 | Folk |
 | 4 | Guerra civil española |
 | 4 | Huerta |
-| 4 | IA |
 | 4 | Investigación |
 | 4 | Irán |
-| 4 | Jornada y mesas redondas |
 | 4 | Juego |
 | 4 | Justicia restaurativa |
 | 4 | Karaoke |
@@ -339,9 +337,7 @@
 | 4 | Laboratorio ciudadano |
 | 4 | Libertario |
 | 4 | Livecoding |
-| 4 | Lucha |
 | 4 | Makers |
-| 4 | Móstoles |
 | 4 | Okupación |
 | 4 | Online |
 | 4 | Organización |
@@ -353,12 +349,10 @@
 | 4 | Salsa |
 | 4 | Salud |
 | 4 | Sputnik |
-| 4 | TECHNO |
+| 4 | Techno |
 | 4 | Tecnopolítica |
-| 4 | Tertulia literaria |
 | 4 | Transición energética |
 | 4 | carteoApresxs |
-| 3 | AVdP |
 | 3 | AbrirBrecha |
 | 3 | Actividades familiares |
 | 3 | Agricultura |
@@ -525,7 +519,6 @@
 | 2 | Infiltraciones |
 | 2 | Iniciación |
 | 2 | Inteligencia emocional |
-| 2 | Inteligencia_artificial |
 | 2 | Intergeneracional |
 | 2 | Juventud |
 | 2 | Karawanzine |
@@ -575,7 +568,6 @@
 | 2 | Programación |
 | 2 | Protectoras |
 | 2 | Python |
-| 2 | RBUI |
 | 2 | Recaudacion para las victimas |
 | 2 | Reciclar |
 | 2 | Recital |
@@ -723,7 +715,6 @@
 | 1 | CLASE |
 | 1 | COMPASIÓN |
 | 1 | COP |
-| 1 | CSA |
 | 1 | CSAEskaleraKarakola |
 | 1 | CSIC |
 | 1 | CSO Vetades |
